@@ -28,10 +28,12 @@ export function ArticleCard({ item, read, saved, onToggleRead, onToggleSave }) {
         </div>
       </div>
 
-      <p className="mt-3 text-sm leading-6 text-slate-300">{item.summary}</p>
+      <div className="mt-3 rounded-xl bg-white/[0.03] px-3 py-3 border border-white/[0.04]">
+        <p className="text-sm text-slate-200 leading-6 whitespace-pre-line">{item.summary}</p>
+      </div>
 
-      <div className="mt-3 rounded-xl bg-white/[0.03] px-3 py-2.5 border border-white/[0.04]">
-        <p className="text-[11px] font-semibold uppercase tracking-wide text-accent/90 mb-1">Simple example</p>
+      <div className="mt-3 rounded-xl bg-accent/[0.06] px-3 py-2.5 border border-accent/10">
+        <p className="text-[11px] font-semibold uppercase tracking-wide text-accent/90 mb-1">Why it matters</p>
         <p className="text-sm text-slate-200 leading-6">{item.simple_takeaway}</p>
       </div>
 

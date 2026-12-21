@@ -329,14 +329,21 @@ def fallback_summary(title: str, description: str, source: str) -> tuple[str, st
     if len(desc) > 700:
         desc = desc[:700].rsplit(" ", 1)[0] + "."
     if desc:
-        plain = desc if len(desc) <= 420 else desc[:420].rsplit(" ", 1)[0] + "."
+        plain = desc if len(desc) <= 520 else desc[:520].rsplit(" ", 1)[0] + "."
         if not plain.endswith((".", "!", "?")):
             plain += "."
-        summary = f"Simple explanation: {source} shared “{clean_text(title)}”. {plain}"
-        takeaway = "Simple example: if this applies to your work, try one small use case and see whether it actually helps."
+        summary = (
+            f"What happened: {source} shared “{clean_text(title)}”.\n"
+            f"In simple words: {plain}\n"
+            "Simple example: this is a reference point; check it only if it touches your stack or work."
+        )
+        takeaway = "Why it matters: useful only if it affects your tools, decisions, or learning goals."
         return summary, takeaway
-    summary = f"Simple explanation: {source} published “{clean_text(title)}”. The feed did not include a description, so there is no reliable example yet."
-    takeaway = "Simple example: open the original source first, then decide if it is worth your time."
+    summary = (
+        f"What happened: {source} published “{clean_text(title)}”.\n"
+        "In simple words: the feed did not include enough detail for a reliable explanation."
+    )
+    takeaway = "Why it matters: check the source only if the title is directly relevant to you."
     return summary, takeaway
 
 
@@ -351,10 +358,11 @@ def gemini_summary(item: dict, api_key: str) -> tuple[str, str] | None:
         "contents": [{
             "parts": [{
                 "text": (
-                    "Using ONLY the supplied information, write in calm, simple English. Write exactly two short sentences: "
-                    "first a simple explanation of what happened, then a simple example of how a developer might use or notice it. "
-                    "Do not dramatize. Do not invent facts. Do not use markdown. "
-                    "Return JSON with keys summary and simple_takeaway.\n\n"
+                    "Using ONLY the supplied information, explain the item so a developer does not need to open the source. "
+                    "Write in calm, plain English with exactly four short labelled lines:\n"
+                    "What happened: ...\nIn simple words: ...\nSimple example: ...\nWhy it matters: ...\n"
+                    "Total 80-120 words. Do not dramatize. Do not invent facts. Do not use markdown. "
+                    "Put those four lines in the summary field and put only the 'Why it matters' line in simple_takeaway.\n\n"
                     f"Title: {item['title']}\nSource: {item['source']}\nDescription: {item.get('description','')}\nTags: {', '.join(item.get('tags', []))}"
                 )
             }]
@@ -493,7 +501,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Fetch and normalize The Chaos daily digest.")
     parser.add_argument("--max-per-feed", type=int, default=3, help="Maximum entries kept per feed")
     parser.add_argument("--recent-days", type=int, default=10, help="Skip entries older than this unless high signal")
-    parser.add_argument("--gemini-per-group", type=int, default=1, help="Max Gemini summaries per group (AI, dev, podcasts)")
+    parser.add_argument("--gemini-per-group", type=int, default=3, help="Max Gemini summaries per group (AI, dev, podcasts)")
     args = parser.parse_args()
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)

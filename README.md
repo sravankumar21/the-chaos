@@ -8,7 +8,7 @@ A free, private, daily dashboard for AI news, software engineering, technology t
 
 ## What you get
 
-- **The Chaos** — daily digest split into **AI News** and **Software & Dev**, with highlights, importance, two-sentence summaries, simple takeaways, reading time, and direct source links.
+- **The Chaos** — daily digest split into **AI News** and **Software & Dev**, with highlights, importance, plain-English explainers, simple examples, why-it-matters notes, reading time, and direct source links.
 - **Podcasts & Launches** — curated model launches, keynotes, interviews, and podcast episodes from public feeds.
 - **Life & Case Studies** — short, balanced stories about relationships, boundaries, decisions, communication, and emotional maturity.
 - **My Knowledge Vault** — bookmarks from every tab, stored only as small metadata in your browser.
@@ -124,7 +124,7 @@ The script writes `public/data/digest.json`, `public/data/podcasts.json`, and `p
 
 ## 5. Optional: Gemini summaries
 
-The app works fully without Gemini. If a `GEMINI_API_KEY` secret exists, the fetcher asks Gemini to produce two plain-English sentences and one takeaway using only the supplied feed item text. If the key is missing, invalid, rate-limited, or returns bad output, the fetcher silently uses a deterministic fallback summary built from the feed description. The frontend never sees or stores the key.
+The app works fully without Gemini. If a `GEMINI_API_KEY` secret exists, the fetcher asks Gemini to produce a short four-part explainer (what happened, in simple words, simple example, why it matters) using only the supplied feed item text. If the key is missing, invalid, rate-limited, or returns bad output, the fetcher silently uses a deterministic fallback summary built from the feed description. The frontend never sees or stores the key.
 
 To enable it:
 
