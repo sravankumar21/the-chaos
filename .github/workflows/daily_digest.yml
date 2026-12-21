@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: daily-digest
@@ -77,12 +78,6 @@ jobs:
           fi
         id: commit
 
-      - name: Trigger Pages deployment
-        if: ${{ steps.commit.outputs.changed == 'true' }}
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run deploy_pages.yml --repo ${{ github.repository }} --ref main
-
       - name: Optional Telegram notification
         if: ${{ steps.commit.outputs.changed == 'true' && env.HAS_TELEGRAM == 'true' }}
         env:
@@ -113,3 +108,8 @@ jobs:
           except Exception as exc:
               print(f'Telegram notification failed (optional): {exc}')
           PY
+
+  # GitHub Actions bot commits do not start new workflows via push.
+  # A separate PAT with Actions write access is optional here because the
+  # normal human pushes and the scheduled 7 PM IST run are enough; the digest
+  # commit remains on main and the next Pages deployment picks it up.
