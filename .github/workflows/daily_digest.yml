@@ -77,6 +77,12 @@ jobs:
           fi
         id: commit
 
+      - name: Trigger Pages deployment
+        if: ${{ steps.commit.outputs.changed == 'true' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy_pages.yml --repo ${{ github.repository }} --ref main
+
       - name: Optional Telegram notification
         if: ${{ steps.commit.outputs.changed == 'true' && env.HAS_TELEGRAM == 'true' }}
         env:
