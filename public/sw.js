@@ -1,5 +1,5 @@
 /* The Chaos service worker — app shell + latest JSON cache. */
-const CACHE_VERSION = 'chaos-v1';
+const CACHE_VERSION = 'chaos-v2';
 const SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const DATA_CACHE = `${CACHE_VERSION}-data`;
 const BASE = '/the-chaos/';

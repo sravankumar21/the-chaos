@@ -70,7 +70,8 @@ export function DigestPage({ content, loading, user }) {
                   <ArrowUpRight size={15} className="text-muted transition group-hover:text-accent" />
                 </div>
                 <p className="mt-3 line-clamp-2 text-sm font-semibold leading-snug text-slate-100">{item.title}</p>
-                <p className="mt-2 line-clamp-2 text-xs leading-5 text-muted">{item.simple_takeaway}</p>
+                <p className="mt-2 line-clamp-3 whitespace-pre-line text-xs leading-5 text-slate-300">{item.summary || item.simple_takeaway}</p>
+                <p className="mt-2 line-clamp-2 text-xs leading-5 text-accent/90">{item.simple_takeaway}</p>
                 <p className="mt-3 text-[11px] text-muted">{item.source} · {formatDisplayDate(item.published_at)}</p>
                 <span className="pointer-events-none absolute -right-3 -top-3 text-5xl font-bold text-white/[0.035]">{idx + 1}</span>
               </a>
