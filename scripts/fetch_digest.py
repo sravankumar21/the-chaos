@@ -339,8 +339,12 @@ def fallback_summary(title: str, description: str, source: str) -> tuple[str, st
     return summary, takeaway
 
 
+GEMINI_DISABLED = False
+
+
 def gemini_summary(item: dict, api_key: str) -> tuple[str, str] | None:
-    if not api_key:
+    global GEMINI_DISABLED
+    if not api_key or GEMINI_DISABLED:
         return None
     payload = {
         "contents": [{
@@ -367,8 +371,14 @@ def gemini_summary(item: dict, api_key: str) -> tuple[str, str] | None:
         takeaway = clean_text(obj.get("simple_takeaway"))
         if summary and takeaway:
             return summary, takeaway
+    except urllib.error.HTTPError as exc:
+        # Free-tier quota is limited. Stop making calls for this run rather
+        # than spamming 429s; deterministic fallback keeps the digest complete.
+        print(f"  Gemini unavailable ({exc.code}); using deterministic fallback for remaining items.", file=sys.stderr)
+        if exc.code in {429, 403}:
+            GEMINI_DISABLED = True
     except Exception as exc:
-        print(f"  Gemini summarization failed: {exc}", file=sys.stderr)
+        print(f"  Gemini summarization failed ({exc}); using deterministic fallback.", file=sys.stderr)
     return None
 
 
@@ -402,11 +412,7 @@ def normalize_entry(raw: dict, feed: dict, fetched_at: str, gemini_key: str) -> 
         "content_type": "youtube" if feed["kind"] == "youtube" else "podcast" if feed["kind"] == "podcast" else "article",
         "_score": score,
     }
-    generated = gemini_summary(entry, gemini_key)
-    if generated:
-        entry["summary"], entry["simple_takeaway"] = generated
-    else:
-        entry["summary"], entry["simple_takeaway"] = fallback_summary(title, description, feed["source"])
+    entry["summary"], entry["simple_takeaway"] = fallback_summary(title, description, feed["source"])
     if feed["kind"] in {"youtube", "podcast"}:
         minutes = parse_duration(raw.get("duration"))
         if minutes:
@@ -459,10 +465,33 @@ def build_highlights(ai_items: list[dict], dev_items: list[dict]) -> list[str]:
     return out
 
 
+def summarize_selected(items: list[dict], api_key: str, limit: int, label: str) -> int:
+    """Summarize only a small number of important new items per content group."""
+    if not api_key or limit <= 0 or GEMINI_DISABLED:
+        return 0
+    candidates = [
+        i for i in items
+        if i.get("_score", 0) >= 10 and i.get("description")
+    ]
+    candidates.sort(key=lambda i: i.get("_score", 0), reverse=True)
+    done = 0
+    for item in candidates[:limit]:
+        if GEMINI_DISABLED:
+            break
+        generated = gemini_summary(item, api_key)
+        if generated:
+            item["summary"], item["simple_takeaway"] = generated
+            done += 1
+    if done:
+        print(f"  Gemini summarized {done} {label} item(s).")
+    return done
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Fetch and normalize The Chaos daily digest.")
     parser.add_argument("--max-per-feed", type=int, default=20, help="Maximum entries kept per feed")
     parser.add_argument("--recent-days", type=int, default=21, help="Skip entries older than this unless high signal")
+    parser.add_argument("--gemini-per-group", type=int, default=5, help="Max Gemini summaries per group (AI, dev, podcasts)")
     args = parser.parse_args()
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
@@ -524,6 +553,11 @@ def main() -> int:
     dev_items = merge(existing_dev, new_dev)
     podcast_items = merge(existing_podcasts, new_podcasts)
 
+    # Keep Gemini usage small: at most N important items in each tab per run.
+    summarize_selected(ai_items, gemini_key, args.gemini_per_group, "AI")
+    summarize_selected(dev_items, gemini_key, args.gemini_per_group, "dev")
+    summarize_selected(podcast_items, gemini_key, args.gemini_per_group, "podcast")
+
     # Strip internal scores from persisted data.
     def public_item(item):
         return {k: v for k, v in item.items() if not k.startswith("_")}
@@ -558,7 +592,8 @@ def main() -> int:
         "failed_feeds": failed,
         "failed_feed_urls": [f["url"] for f in failed],
         "notes": {
-            "summarization": "gemini" if gemini_key else "deterministic-fallback",
+            "summarization": ("gemini" if gemini_key else "deterministic-fallback"),
+            "gemini_budget_per_group": args.gemini_per_group,
             "timezone": "Asia/Kolkata (IST) for UI display; stored timestamps are UTC ISO 8601",
         },
     }
