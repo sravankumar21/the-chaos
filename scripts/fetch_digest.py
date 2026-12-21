@@ -355,7 +355,7 @@ def gemini_summary(item: dict, api_key: str) -> tuple[str, str] | None:
         }],
         "generationConfig": {"temperature": 0.2, "maxOutputTokens": 300},
     }
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={urllib.parse.quote(api_key)}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key={urllib.parse.quote(api_key)}"
     try:
         req = urllib.request.Request(url, data=json.dumps(payload).encode(), headers={"Content-Type": "application/json", "User-Agent": USER_AGENT}, method="POST")
         with urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT) as resp:
