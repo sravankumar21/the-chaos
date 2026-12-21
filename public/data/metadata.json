@@ -1,0 +1,14 @@
+{
+  "generated_at": null,
+  "last_successful_update": null,
+  "last_attempted_update": null,
+  "feed_stats": {
+    "total_feeds": 0,
+    "successful_feeds": 0,
+    "failed_feeds": 0,
+    "total_entries": 0
+  },
+  "failed_feed_urls": [],
+  "status": "starter",
+  "note": "Starter content is bundled so the app works before the first automated fetch. Once GitHub Actions runs, this will be replaced by live digest metadata."
+}

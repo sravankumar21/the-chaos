@@ -1,0 +1,16 @@
+{
+  "name": "The Chaos",
+  "short_name": "The Chaos",
+  "description": "Your personal daily digest for AI, software engineering, technology, and real-world perspective.",
+  "start_url": "/the-chaos/",
+  "scope": "/the-chaos/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0d10",
+  "theme_color": "#0b0d10",
+  "icons": [
+    { "src": "/the-chaos/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/the-chaos/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/the-chaos/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

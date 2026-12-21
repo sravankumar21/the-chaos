@@ -1,0 +1,109 @@
+name: Daily Digest
+
+on:
+  schedule:
+    - cron: '30 13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      HAS_TELEGRAM: ${{ secrets.TELEGRAM_BOT_TOKEN != '' && secrets.TELEGRAM_CHAT_ID != '' }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run digest fetcher
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/fetch_digest.py
+
+      - name: Read digest summary
+        id: summary
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          d = json.load(open('public/data/digest.json'))
+          m = json.load(open('public/data/metadata.json'))
+          items = {i['id']: i for c in d.get('categories', {}).values() for i in c}
+          highlights = [items[i] for i in d.get('highlights', []) if i in items][:3]
+          lines = [f"**The Chaos — Daily Digest**", ""]
+          if highlights:
+              lines.append("Today's highlights:")
+              for i in highlights:
+                  lines.append(f"- [{i['title']}]({i['source_url']}) — {i['simple_takeaway']}")
+          else:
+              lines.append("No highlights available in this run.")
+          lines += [
+              "",
+              f"New/kept articles: {len(d.get('categories', {}).get('ai', [])) + len(d.get('categories', {}).get('dev', []))}",
+              f"Feeds OK: {m['feed_stats']['successful_feeds']}/{m['feed_stats']['total_feeds']}",
+              "",
+              f"Open The Chaos: https://sravankumar21.github.io/the-chaos/",
+          ]
+          text = "\n".join(lines)
+          # GitHub Actions outputs need escaped newlines.
+          print("body<<EOF")
+          print(text)
+          print("EOF")
+          PY
+
+      - name: Commit updated content
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/data/*.json
+          if git diff --cached --quiet; then
+            echo "No content changes to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "chore: update daily digest $(date -u +%Y-%m-%d)"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+        id: commit
+
+      - name: Optional Telegram notification
+        if: ${{ steps.commit.outputs.changed == 'true' && env.HAS_TELEGRAM == 'true' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_MESSAGE: ${{ steps.summary.outputs.body }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.parse, urllib.request
+          token = os.environ.get('TELEGRAM_BOT_TOKEN', '')
+          chat = os.environ.get('TELEGRAM_CHAT_ID', '')
+          message = os.environ.get('TELEGRAM_MESSAGE', '')
+          if not token or not chat:
+              print('Telegram secrets not configured; skipping.')
+              raise SystemExit(0)
+          url = f'https://api.telegram.org/bot{token}/sendMessage'
+          payload = json.dumps({
+              'chat_id': chat,
+              'text': message,
+              'parse_mode': 'Markdown',
+              'disable_web_page_preview': True,
+          }).encode()
+          req = urllib.request.Request(url, data=payload, headers={'Content-Type': 'application/json'})
+          try:
+              with urllib.request.urlopen(req, timeout=15) as resp:
+                  json.load(resp)
+              print('Telegram notification sent.')
+          except Exception as exc:
+              print(f'Telegram notification failed (optional): {exc}')
+          PY
