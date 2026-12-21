@@ -359,7 +359,7 @@ def gemini_summary(item: dict, api_key: str) -> tuple[str, str] | None:
         }],
         "generationConfig": {"temperature": 0.2, "maxOutputTokens": 300},
     }
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key={urllib.parse.quote(api_key)}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key={urllib.parse.quote(api_key)}"
     try:
         req = urllib.request.Request(url, data=json.dumps(payload).encode(), headers={"Content-Type": "application/json", "User-Agent": USER_AGENT}, method="POST")
         with urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT) as resp:
@@ -491,7 +491,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Fetch and normalize The Chaos daily digest.")
     parser.add_argument("--max-per-feed", type=int, default=20, help="Maximum entries kept per feed")
     parser.add_argument("--recent-days", type=int, default=21, help="Skip entries older than this unless high signal")
-    parser.add_argument("--gemini-per-group", type=int, default=5, help="Max Gemini summaries per group (AI, dev, podcasts)")
+    parser.add_argument("--gemini-per-group", type=int, default=1, help="Max Gemini summaries per group (AI, dev, podcasts)")
     args = parser.parse_args()
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
