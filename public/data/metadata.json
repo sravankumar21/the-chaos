@@ -1,39 +1,14 @@
 {
-  "generated_at": "2026-12-21T16:30:06.786546+00:00",
-  "last_successful_update": "2026-12-21T16:30:06.786546+00:00",
-  "last_attempted_update": "2026-12-21T16:30:06.786546+00:00",
-  "status": "live",
+  "generated_at": null,
+  "last_successful_update": null,
+  "last_attempted_update": null,
   "feed_stats": {
-    "total_feeds": 56,
-    "successful_feeds": 53,
-    "failed_feeds": 3,
-    "total_entries": 589
+    "total_feeds": 0,
+    "successful_feeds": 0,
+    "failed_feeds": 0,
+    "total_entries": 0
   },
-  "failed_feeds": [
-    {
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/rss.xml",
-      "error": "not well-formed (invalid token): line 1, column 0"
-    },
-    {
-      "source": "Import AI",
-      "url": "https://importai.substack.com/feed",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "CSS-Tricks",
-      "url": "https://css-tricks.com/feed/",
-      "error": "HTTP Error 415: Unsupported Media Type"
-    }
-  ],
-  "failed_feed_urls": [
-    "https://deepmind.google/blog/rss.xml",
-    "https://importai.substack.com/feed",
-    "https://css-tricks.com/feed/"
-  ],
-  "notes": {
-    "summarization": "gemini",
-    "gemini_budget_per_group": 5,
-    "timezone": "Asia/Kolkata (IST) for UI display; stored timestamps are UTC ISO 8601"
-  }
+  "failed_feed_urls": [],
+  "status": "starter",
+  "note": "Starter content is bundled so the app works before the first automated fetch. Once GitHub Actions runs, this will be replaced by live digest metadata."
 }

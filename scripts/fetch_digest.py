@@ -329,13 +329,14 @@ def fallback_summary(title: str, description: str, source: str) -> tuple[str, st
     if len(desc) > 700:
         desc = desc[:700].rsplit(" ", 1)[0] + "."
     if desc:
-        first = f"{source} shared an update titled “{clean_text(title)}”."
-        second = desc if desc.endswith((".", "!", "?")) else desc + "."
-        summary = f"{first} {second}"
-        takeaway = f"If this affects your stack or work, read the original source and decide whether it is worth trying or tracking."
+        plain = desc if len(desc) <= 420 else desc[:420].rsplit(" ", 1)[0] + "."
+        if not plain.endswith((".", "!", "?")):
+            plain += "."
+        summary = f"Simple explanation: {source} shared “{clean_text(title)}”. {plain}"
+        takeaway = "Simple example: if this applies to your work, try one small use case and see whether it actually helps."
         return summary, takeaway
-    summary = f"{source} published “{clean_text(title)}”. The feed did not include a description, so open the original source for the details."
-    takeaway = "Check the original source directly before deciding whether it matters to your work."
+    summary = f"Simple explanation: {source} published “{clean_text(title)}”. The feed did not include a description, so there is no reliable example yet."
+    takeaway = "Simple example: open the original source first, then decide if it is worth your time."
     return summary, takeaway
 
 
@@ -350,9 +351,10 @@ def gemini_summary(item: dict, api_key: str) -> tuple[str, str] | None:
         "contents": [{
             "parts": [{
                 "text": (
-                    "Using ONLY the supplied information, write exactly two plain-English sentences summarizing "
-                    "what happened and why a developer should care, then one short Simple Takeaway sentence. "
-                    "Do not invent facts. Do not use markdown. Return JSON with keys summary and simple_takeaway.\n\n"
+                    "Using ONLY the supplied information, write in calm, simple English. Write exactly two short sentences: "
+                    "first a simple explanation of what happened, then a simple example of how a developer might use or notice it. "
+                    "Do not dramatize. Do not invent facts. Do not use markdown. "
+                    "Return JSON with keys summary and simple_takeaway.\n\n"
                     f"Title: {item['title']}\nSource: {item['source']}\nDescription: {item.get('description','')}\nTags: {', '.join(item.get('tags', []))}"
                 )
             }]
@@ -489,8 +491,8 @@ def summarize_selected(items: list[dict], api_key: str, limit: int, label: str) 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Fetch and normalize The Chaos daily digest.")
-    parser.add_argument("--max-per-feed", type=int, default=20, help="Maximum entries kept per feed")
-    parser.add_argument("--recent-days", type=int, default=21, help="Skip entries older than this unless high signal")
+    parser.add_argument("--max-per-feed", type=int, default=3, help="Maximum entries kept per feed")
+    parser.add_argument("--recent-days", type=int, default=10, help="Skip entries older than this unless high signal")
     parser.add_argument("--gemini-per-group", type=int, default=1, help="Max Gemini summaries per group (AI, dev, podcasts)")
     args = parser.parse_args()
 
@@ -547,7 +549,7 @@ def main() -> int:
     def merge(old, new):
         merged = dedupe(new + old)
         merged.sort(key=lambda i: (i.get("published_at") or ""), reverse=True)
-        return merged[:120]
+        return merged[:24]
 
     ai_items = merge(existing_ai, new_ai)
     dev_items = merge(existing_dev, new_dev)
