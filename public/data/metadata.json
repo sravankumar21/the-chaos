@@ -1,14 +1,26 @@
 {
-  "generated_at": null,
-  "last_successful_update": null,
-  "last_attempted_update": null,
+  "generated_at": "2026-12-21T16:15:48.777192+00:00",
+  "last_successful_update": "2026-12-21T16:15:48.777192+00:00",
+  "last_attempted_update": "2026-12-21T16:15:48.777192+00:00",
+  "status": "live",
   "feed_stats": {
-    "total_feeds": 0,
-    "successful_feeds": 0,
-    "failed_feeds": 0,
-    "total_entries": 0
+    "total_feeds": 56,
+    "successful_feeds": 55,
+    "failed_feeds": 1,
+    "total_entries": 617
   },
-  "failed_feed_urls": [],
-  "status": "starter",
-  "note": "Starter content is bundled so the app works before the first automated fetch. Once GitHub Actions runs, this will be replaced by live digest metadata."
+  "failed_feeds": [
+    {
+      "source": "Import AI",
+      "url": "https://importai.substack.com/feed",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "failed_feed_urls": [
+    "https://importai.substack.com/feed"
+  ],
+  "notes": {
+    "summarization": "gemini",
+    "timezone": "Asia/Kolkata (IST) for UI display; stored timestamps are UTC ISO 8601"
+  }
 }
