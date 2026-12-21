@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:27:08.123508+00:00",
+  "generated_at": "2026-12-21T16:30:06.786546+00:00",
   "items": [
     {
       "id": "yt-dotnet-2edf1d22eb0dbdc5",
@@ -8,7 +8,7 @@
       "source_url": "https://www.youtube.com/watch?v=UOWeBlRaCwI",
       "canonical_url": "https://youtube.com/watch?v=UOWeBlRaCwI",
       "published_at": "2026-12-21T15:00:16+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET",
@@ -29,7 +29,7 @@
       "source_url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
       "canonical_url": "https://youtube.com/watch?v=Fe1KhJWR-UI",
       "published_at": "2026-12-21T14:12:43+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "OpenAI",
@@ -50,7 +50,7 @@
       "source_url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
       "canonical_url": "https://youtube.com/watch?v=X4SyCMN4P8Y",
       "published_at": "2026-12-21T14:12:19+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "OpenAI",
@@ -71,7 +71,7 @@
       "source_url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
       "canonical_url": "https://youtube.com/watch?v=k6k-l4MAPCg",
       "published_at": "2026-12-21T14:10:11+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "OpenAI",
@@ -92,7 +92,7 @@
       "source_url": "https://syntax.fm/1065",
       "canonical_url": "https://syntax.fm/1065",
       "published_at": "2026-12-21T12:00:00+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Podcasts",
       "tags": [
         "JavaScript",
@@ -116,7 +116,7 @@
       "source_url": "https://www.youtube.com/shorts/IfbzZF7jCVI",
       "canonical_url": "https://youtube.com/shorts/IfbzZF7jCVI",
       "published_at": "2026-12-21T08:00:32+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -137,7 +137,7 @@
       "source_url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
       "canonical_url": "https://lexfridman.com/boris-cherny-katelyn-lesse",
       "published_at": "2026-12-20T22:41:25+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Podcasts",
       "tags": [
         "interviews",
@@ -160,7 +160,7 @@
       "source_url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
       "canonical_url": "https://youtube.com/watch?v=OA4coY6IbQ4",
       "published_at": "2026-12-20T19:55:19+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "OpenAI",
@@ -181,7 +181,7 @@
       "source_url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
       "canonical_url": "https://youtube.com/watch?v=rULRmRt6UT0",
       "published_at": "2026-12-19T17:04:35+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "OpenAI",
@@ -202,7 +202,7 @@
       "source_url": "https://www.youtube.com/shorts/EwzbLgHGjj8",
       "canonical_url": "https://youtube.com/shorts/EwzbLgHGjj8",
       "published_at": "2026-12-19T15:00:35+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "OpenAI",
@@ -223,7 +223,7 @@
       "source_url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
       "canonical_url": "https://youtube.com/watch?v=2Lx_Bgd7ILo",
       "published_at": "2026-12-18T23:37:19+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "OpenAI",
@@ -244,7 +244,7 @@
       "source_url": "https://www.youtube.com/shorts/dsZYoxcd_zQ",
       "canonical_url": "https://youtube.com/shorts/dsZYoxcd_zQ",
       "published_at": "2026-12-18T19:52:10+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "OpenAI",
@@ -265,7 +265,7 @@
       "source_url": "https://www.youtube.com/shorts/5QSvEFeWSXc",
       "canonical_url": "https://youtube.com/shorts/5QSvEFeWSXc",
       "published_at": "2026-12-18T19:50:56+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "OpenAI",
@@ -286,7 +286,7 @@
       "source_url": "https://www.youtube.com/shorts/GiLHRIUOAzk",
       "canonical_url": "https://youtube.com/shorts/GiLHRIUOAzk",
       "published_at": "2026-12-18T19:49:56+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -311,7 +311,7 @@
       "source_url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
       "canonical_url": "https://youtube.com/watch?v=QPYTYjiotXQ",
       "published_at": "2026-12-18T19:00:27+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "OpenAI",
@@ -332,7 +332,7 @@
       "source_url": "https://www.youtube.com/shorts/-R7LTOhCTrg",
       "canonical_url": "https://youtube.com/shorts/-R7LTOhCTrg",
       "published_at": "2026-12-18T18:00:34+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "OpenAI",
@@ -353,7 +353,7 @@
       "source_url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA",
       "canonical_url": "https://youtube.com/watch?v=3ZQbp3FMCyA",
       "published_at": "2026-12-18T17:11:39+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "OpenAI",
@@ -374,7 +374,7 @@
       "source_url": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
       "canonical_url": "https://youtube.com/watch?v=WRarB-E3Yyw",
       "published_at": "2026-12-18T16:24:12+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "OpenAI",
@@ -395,7 +395,7 @@
       "source_url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
       "canonical_url": "https://youtube.com/watch?v=gTyzGrtjL8Y",
       "published_at": "2026-12-18T16:24:05+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "OpenAI",
@@ -416,7 +416,7 @@
       "source_url": "https://www.youtube.com/shorts/Ot1dzVRdrNA",
       "canonical_url": "https://youtube.com/shorts/Ot1dzVRdrNA",
       "published_at": "2026-12-18T15:08:00+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "NVIDIA",
@@ -437,7 +437,7 @@
       "source_url": "https://www.youtube.com/watch?v=ML2ltqtjn8Q",
       "canonical_url": "https://youtube.com/watch?v=ML2ltqtjn8Q",
       "published_at": "2026-12-18T15:00:29+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET",
@@ -458,7 +458,7 @@
       "source_url": "https://www.nytimes.com/column/hard-fork",
       "canonical_url": "https://nytimes.com/column/hard-fork",
       "published_at": "2026-12-18T11:00:00+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Podcasts",
       "tags": [
         "technology",
@@ -479,7 +479,7 @@
       "source_url": "https://www.youtube.com/watch?v=Bub-XNv5s1E",
       "canonical_url": "https://youtube.com/watch?v=Bub-XNv5s1E",
       "published_at": "2026-12-18T08:00:32+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -501,7 +501,7 @@
       "source_url": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
       "canonical_url": "https://youtube.com/watch?v=c0lNaI0BaUM",
       "published_at": "2026-12-18T02:54:31+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "OpenAI",
@@ -522,7 +522,7 @@
       "source_url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU",
       "canonical_url": "https://youtube.com/watch?v=Qk0JZ5ca6oU",
       "published_at": "2026-12-17T20:00:13+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Google",
@@ -543,7 +543,7 @@
       "source_url": "https://changelog.com/podcast/696",
       "canonical_url": "https://changelog.com/podcast/696",
       "published_at": "2026-12-17T20:00:00+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Podcasts",
       "tags": [
         "open source",
@@ -565,7 +565,7 @@
       "source_url": "https://www.youtube.com/watch?v=F8kaY_y5oqs",
       "canonical_url": "https://youtube.com/watch?v=F8kaY_y5oqs",
       "published_at": "2026-12-17T18:59:20+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET",
@@ -587,7 +587,7 @@
       "source_url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
       "canonical_url": "https://youtube.com/watch?v=l3FJZzTTXl0",
       "published_at": "2026-12-17T18:00:28+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "DeepMind",
@@ -608,7 +608,7 @@
       "source_url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
       "canonical_url": "https://youtube.com/watch?v=mY9lemOtqmU",
       "published_at": "2026-12-17T17:24:23+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "Anthropic",
@@ -629,7 +629,7 @@
       "source_url": "https://www.youtube.com/watch?v=1tyywaRhWck",
       "canonical_url": "https://youtube.com/watch?v=1tyywaRhWck",
       "published_at": "2026-12-17T17:12:59+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "Anthropic",
@@ -650,7 +650,7 @@
       "source_url": "https://www.youtube.com/watch?v=sUd7EsTzsMQ",
       "canonical_url": "https://youtube.com/watch?v=sUd7EsTzsMQ",
       "published_at": "2026-12-17T17:00:04+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -672,7 +672,7 @@
       "source_url": "https://www.youtube.com/watch?v=ENfIOhcxbWg",
       "canonical_url": "https://youtube.com/watch?v=ENfIOhcxbWg",
       "published_at": "2026-12-17T14:00:23+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "AI engineering",
@@ -693,7 +693,7 @@
       "source_url": "https://www.youtube.com/shorts/OQqZc8jLkHg",
       "canonical_url": "https://youtube.com/shorts/OQqZc8jLkHg",
       "published_at": "2026-12-17T14:00:04+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "NVIDIA",
@@ -714,7 +714,7 @@
       "source_url": "https://www.youtube.com/watch?v=aCTQE97erXo",
       "canonical_url": "https://youtube.com/watch?v=aCTQE97erXo",
       "published_at": "2026-12-17T12:10:42+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "DeepMind",
@@ -735,7 +735,7 @@
       "source_url": "https://www.youtube.com/shorts/eLFdS1IlZws",
       "canonical_url": "https://youtube.com/shorts/eLFdS1IlZws",
       "published_at": "2026-12-17T11:58:42+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "Hugging Face",
@@ -756,7 +756,7 @@
       "source_url": "https://www.youtube.com/watch?v=KopRwfR2RJg",
       "canonical_url": "https://youtube.com/watch?v=KopRwfR2RJg",
       "published_at": "2026-12-17T11:00:10+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "NVIDIA",
@@ -777,7 +777,7 @@
       "source_url": "https://share.transistor.fm/s/687949d4",
       "canonical_url": "https://share.transistor.fm/s/687949d4",
       "published_at": "2026-12-17T10:00:00+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Podcasts",
       "tags": [
         "AI",
@@ -799,7 +799,7 @@
       "source_url": "https://softwareengineeringdaily.com/podcasts/inside-metas-open-source-build-system/",
       "canonical_url": "https://softwareengineeringdaily.com/podcasts/inside-metas-open-source-build-system",
       "published_at": "2026-12-17T10:00:00+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Podcasts",
       "tags": [
         "software",
@@ -820,7 +820,7 @@
       "source_url": "https://www.youtube.com/watch?v=OICjhwYByEU",
       "canonical_url": "https://youtube.com/watch?v=OICjhwYByEU",
       "published_at": "2026-12-17T07:01:54+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET",
@@ -841,7 +841,7 @@
       "source_url": "https://www.youtube.com/watch?v=fUG4HaMqnek",
       "canonical_url": "https://youtube.com/watch?v=fUG4HaMqnek",
       "published_at": "2026-12-16T20:02:35+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Google",
@@ -862,7 +862,7 @@
       "source_url": "https://www.youtube.com/watch?v=d9EXwn1Eshs",
       "canonical_url": "https://youtube.com/watch?v=d9EXwn1Eshs",
       "published_at": "2026-12-16T20:00:29+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "AI engineering",
@@ -883,7 +883,7 @@
       "source_url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
       "canonical_url": "https://youtube.com/watch?v=a22ukUDFHgY",
       "published_at": "2026-12-16T18:15:50+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "DeepMind",
@@ -904,7 +904,7 @@
       "source_url": "https://www.youtube.com/shorts/1I5ty4lQl2c",
       "canonical_url": "https://youtube.com/shorts/1I5ty4lQl2c",
       "published_at": "2026-12-16T15:38:16+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "Anthropic",
@@ -925,7 +925,7 @@
       "source_url": "https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve",
       "canonical_url": "https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve",
       "published_at": "2026-12-16T15:28:00+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Podcasts",
       "tags": [
         "AI",
@@ -946,7 +946,7 @@
       "source_url": "https://www.youtube.com/watch?v=5jxA7FRxFso",
       "canonical_url": "https://youtube.com/watch?v=5jxA7FRxFso",
       "published_at": "2026-12-16T14:00:25+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "AI engineering",
@@ -968,7 +968,7 @@
       "source_url": "https://www.youtube.com/watch?v=-l4wx-_tRCk",
       "canonical_url": "https://youtube.com/watch?v=-l4wx-_tRCk",
       "published_at": "2026-12-16T14:00:23+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -989,7 +989,7 @@
       "source_url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
       "canonical_url": "https://youtube.com/watch?v=kqsnjxIbCTg",
       "published_at": "2026-12-16T12:05:24+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "DeepMind",
@@ -1010,7 +1010,7 @@
       "source_url": "https://syntax.fm/1064",
       "canonical_url": "https://syntax.fm/1064",
       "published_at": "2026-12-16T12:00:00+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Podcasts",
       "tags": [
         "JavaScript",
@@ -1033,7 +1033,7 @@
       "source_url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
       "canonical_url": "https://youtube.com/watch?v=gDcIGyv1BKI",
       "published_at": "2026-12-16T10:28:33+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "DeepMind",
@@ -1055,7 +1055,7 @@
       "source_url": "https://www.youtube.com/shorts/UEAH--23bSs",
       "canonical_url": "https://youtube.com/shorts/UEAH--23bSs",
       "published_at": "2026-12-15T22:00:24+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Google",
@@ -1076,7 +1076,7 @@
       "source_url": "https://changelog.com/podcast/695",
       "canonical_url": "https://changelog.com/podcast/695",
       "published_at": "2026-12-15T21:00:00+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Podcasts",
       "tags": [
         "open source",
@@ -1097,7 +1097,7 @@
       "source_url": "https://www.youtube.com/watch?v=bQp756z71R0",
       "canonical_url": "https://youtube.com/watch?v=bQp756z71R0",
       "published_at": "2026-12-15T20:00:32+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "AI engineering",
@@ -1118,7 +1118,7 @@
       "source_url": "https://www.youtube.com/watch?v=7xRooahzm-8",
       "canonical_url": "https://youtube.com/watch?v=7xRooahzm-8",
       "published_at": "2026-12-15T17:57:04+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "DeepMind",
@@ -1139,7 +1139,7 @@
       "source_url": "https://www.youtube.com/shorts/k1drfIqwupI",
       "canonical_url": "https://youtube.com/shorts/k1drfIqwupI",
       "published_at": "2026-12-15T17:00:35+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -1161,7 +1161,7 @@
       "source_url": "https://www.youtube.com/shorts/xpsprkX3nD8",
       "canonical_url": "https://youtube.com/shorts/xpsprkX3nD8",
       "published_at": "2026-12-15T15:04:32+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -1182,7 +1182,7 @@
       "source_url": "https://www.youtube.com/watch?v=8DEN90VhnRo",
       "canonical_url": "https://youtube.com/watch?v=8DEN90VhnRo",
       "published_at": "2026-12-15T14:00:21+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "AI engineering",
@@ -1203,7 +1203,7 @@
       "source_url": "https://softwareengineeringdaily.com/podcasts/python-3-15-and-the-future-of-the-language/",
       "canonical_url": "https://softwareengineeringdaily.com/podcasts/python-3-15-and-the-future-of-the-language",
       "published_at": "2026-12-15T10:00:00+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Podcasts",
       "tags": [
         "software",
@@ -1223,7 +1223,7 @@
       "source_url": "https://darknetdiaries.com/episode/184",
       "canonical_url": "https://darknetdiaries.com/episode/184",
       "published_at": "2026-12-15T08:00:00+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Podcasts",
       "tags": [
         "security",
@@ -1245,7 +1245,7 @@
       "source_url": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
       "canonical_url": "https://youtube.com/watch?v=PG61RxSb-Sk",
       "published_at": "2026-12-14T21:03:59+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "DeepMind",
@@ -1266,7 +1266,7 @@
       "source_url": "https://www.youtube.com/watch?v=jff02Et8VvA",
       "canonical_url": "https://youtube.com/watch?v=jff02Et8VvA",
       "published_at": "2026-12-14T20:00:04+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "AI engineering",
@@ -1287,7 +1287,7 @@
       "source_url": "https://www.youtube.com/watch?v=e78pOkTPSZg",
       "canonical_url": "https://youtube.com/watch?v=e78pOkTPSZg",
       "published_at": "2026-12-14T19:26:20+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET",
@@ -1308,7 +1308,7 @@
       "source_url": "https://www.youtube.com/shorts/-TdPrW_yVek",
       "canonical_url": "https://youtube.com/shorts/-TdPrW_yVek",
       "published_at": "2026-12-14T17:00:35+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Google",
@@ -1329,7 +1329,7 @@
       "source_url": "https://www.youtube.com/shorts/1vYQMn2WH7U",
       "canonical_url": "https://youtube.com/shorts/1vYQMn2WH7U",
       "published_at": "2026-12-14T17:00:28+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -1350,7 +1350,7 @@
       "source_url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ",
       "canonical_url": "https://youtube.com/watch?v=G5HSZdJKzCQ",
       "published_at": "2026-12-14T14:00:26+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "AI engineering",
@@ -1371,7 +1371,7 @@
       "source_url": "https://syntax.fm/1063",
       "canonical_url": "https://syntax.fm/1063",
       "published_at": "2026-12-14T12:00:00+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Podcasts",
       "tags": [
         "JavaScript",
@@ -1396,7 +1396,7 @@
       "source_url": "https://www.youtube.com/shorts/X6HzyE1chh8",
       "canonical_url": "https://youtube.com/shorts/X6HzyE1chh8",
       "published_at": "2026-12-14T08:00:39+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -1418,7 +1418,7 @@
       "source_url": "https://www.youtube.com/watch?v=TqWEJhxcWzk",
       "canonical_url": "https://youtube.com/watch?v=TqWEJhxcWzk",
       "published_at": "2026-12-13T20:00:15+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "AI engineering",
@@ -1439,7 +1439,7 @@
       "source_url": "https://www.youtube.com/watch?v=8qaJcrhTraA",
       "canonical_url": "https://youtube.com/watch?v=8qaJcrhTraA",
       "published_at": "2026-12-13T14:00:29+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "AI engineering",
@@ -1460,7 +1460,7 @@
       "source_url": "https://www.youtube.com/watch?v=UexsaUJzmjg",
       "canonical_url": "https://youtube.com/watch?v=UexsaUJzmjg",
       "published_at": "2026-12-12T20:00:22+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "AI engineering",
@@ -1481,7 +1481,7 @@
       "source_url": "https://www.youtube.com/watch?v=PEkRWqhBbl4",
       "canonical_url": "https://youtube.com/watch?v=PEkRWqhBbl4",
       "published_at": "2026-12-12T14:00:33+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "AI engineering",
@@ -1502,7 +1502,7 @@
       "source_url": "https://www.youtube.com/watch?v=BFF6z6n0skU",
       "canonical_url": "https://youtube.com/watch?v=BFF6z6n0skU",
       "published_at": "2026-12-11T23:29:36+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -1523,7 +1523,7 @@
       "source_url": "https://www.youtube.com/watch?v=6sewricHfnE",
       "canonical_url": "https://youtube.com/watch?v=6sewricHfnE",
       "published_at": "2026-12-11T23:29:11+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -1544,7 +1544,7 @@
       "source_url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y",
       "canonical_url": "https://youtube.com/watch?v=UbFxwXOqi9Y",
       "published_at": "2026-12-11T20:30:17+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "NVIDIA",
@@ -1565,7 +1565,7 @@
       "source_url": "https://www.youtube.com/watch?v=-ZQHi-OiED0",
       "canonical_url": "https://youtube.com/watch?v=-ZQHi-OiED0",
       "published_at": "2026-12-11T20:00:09+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "AI engineering",
@@ -1586,7 +1586,7 @@
       "source_url": "https://www.youtube.com/watch?v=E02Hngge0zI",
       "canonical_url": "https://youtube.com/watch?v=E02Hngge0zI",
       "published_at": "2026-12-11T20:00:05+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Google",
@@ -1607,7 +1607,7 @@
       "source_url": "https://www.youtube.com/shorts/ejv4SdhvU2o",
       "canonical_url": "https://youtube.com/shorts/ejv4SdhvU2o",
       "published_at": "2026-12-11T18:19:57+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -1629,7 +1629,7 @@
       "source_url": "https://www.youtube.com/watch?v=U-h2B8L5haQ",
       "canonical_url": "https://youtube.com/watch?v=U-h2B8L5haQ",
       "published_at": "2026-12-11T17:06:18+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Google",
@@ -1650,7 +1650,7 @@
       "source_url": "https://www.youtube.com/shorts/ZBoMZsgw2MM",
       "canonical_url": "https://youtube.com/shorts/ZBoMZsgw2MM",
       "published_at": "2026-12-11T16:44:35+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -1671,7 +1671,7 @@
       "source_url": "https://www.youtube.com/watch?v=eog15BLdmh4",
       "canonical_url": "https://youtube.com/watch?v=eog15BLdmh4",
       "published_at": "2026-12-11T14:44:44+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "Anthropic",
@@ -1692,7 +1692,7 @@
       "source_url": "https://www.youtube.com/watch?v=RgXOg5SzkWM",
       "canonical_url": "https://youtube.com/watch?v=RgXOg5SzkWM",
       "published_at": "2026-12-11T14:43:36+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "Anthropic",
@@ -1713,7 +1713,7 @@
       "source_url": "https://www.youtube.com/shorts/qLA1x2ytak8",
       "canonical_url": "https://youtube.com/shorts/qLA1x2ytak8",
       "published_at": "2026-12-11T14:41:51+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "Anthropic",
@@ -1734,7 +1734,7 @@
       "source_url": "https://www.youtube.com/watch?v=dhlpFrzDyoU",
       "canonical_url": "https://youtube.com/watch?v=dhlpFrzDyoU",
       "published_at": "2026-12-11T14:00:16+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "AI engineering",
@@ -1755,7 +1755,7 @@
       "source_url": "https://www.youtube.com/shorts/660frlJUsBM",
       "canonical_url": "https://youtube.com/shorts/660frlJUsBM",
       "published_at": "2026-12-11T12:24:09+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "DeepMind",
@@ -1776,7 +1776,7 @@
       "source_url": "https://www.youtube.com/watch?v=MiuIGEytttk",
       "canonical_url": "https://youtube.com/watch?v=MiuIGEytttk",
       "published_at": "2026-12-11T07:10:06+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET",
@@ -1797,7 +1797,7 @@
       "source_url": "https://www.youtube.com/watch?v=FGd_XePbvM8",
       "canonical_url": "https://youtube.com/watch?v=FGd_XePbvM8",
       "published_at": "2026-12-11T00:00:04+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Google",
@@ -1818,7 +1818,7 @@
       "source_url": "https://www.youtube.com/watch?v=4P4T9fvAsmA",
       "canonical_url": "https://youtube.com/watch?v=4P4T9fvAsmA",
       "published_at": "2026-12-10T20:00:36+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "AI engineering",
@@ -1839,7 +1839,7 @@
       "source_url": "https://www.youtube.com/watch?v=aR-FiR0kMeQ",
       "canonical_url": "https://youtube.com/watch?v=aR-FiR0kMeQ",
       "published_at": "2026-12-10T18:45:59+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "NVIDIA",
@@ -1860,7 +1860,7 @@
       "source_url": "https://www.youtube.com/watch?v=vSclC2HEMMU",
       "canonical_url": "https://youtube.com/watch?v=vSclC2HEMMU",
       "published_at": "2026-12-10T17:00:01+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -1882,7 +1882,7 @@
       "source_url": "https://www.youtube.com/watch?v=hIdVlOdnvuE",
       "canonical_url": "https://youtube.com/watch?v=hIdVlOdnvuE",
       "published_at": "2026-12-10T14:02:54+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -1903,7 +1903,7 @@
       "source_url": "https://www.youtube.com/watch?v=c3Zw3I_aowU",
       "canonical_url": "https://youtube.com/watch?v=c3Zw3I_aowU",
       "published_at": "2026-12-10T14:00:23+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "AI engineering",
@@ -1924,7 +1924,7 @@
       "source_url": "https://share.transistor.fm/s/0c5ed172",
       "canonical_url": "https://share.transistor.fm/s/0c5ed172",
       "published_at": "2026-12-10T10:00:00+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Podcasts",
       "tags": [
         "AI",
@@ -1947,7 +1947,7 @@
       "source_url": "https://softwareengineeringdaily.com/podcasts/sed-news-nvidias-ceo-reversal-anthropics-ipo-and-git-at-agent-scale/",
       "canonical_url": "https://softwareengineeringdaily.com/podcasts/sed-news-nvidias-ceo-reversal-anthropics-ipo-and-git-at-agent-scale",
       "published_at": "2026-12-10T10:00:00+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Podcasts",
       "tags": [
         "software",
@@ -1970,7 +1970,7 @@
       "source_url": "https://www.youtube.com/shorts/_Vnu6k-NPRQ",
       "canonical_url": "https://youtube.com/shorts/_Vnu6k-NPRQ",
       "published_at": "2026-12-10T08:00:38+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -1991,7 +1991,7 @@
       "source_url": "https://www.youtube.com/watch?v=1MwdP7SNazg",
       "canonical_url": "https://youtube.com/watch?v=1MwdP7SNazg",
       "published_at": "2026-12-10T08:00:21+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -2013,7 +2013,7 @@
       "source_url": "https://www.youtube.com/watch?v=zWJG0_u9ClU",
       "canonical_url": "https://youtube.com/watch?v=zWJG0_u9ClU",
       "published_at": "2026-12-10T00:36:20+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "NVIDIA",
@@ -2034,7 +2034,7 @@
       "source_url": "https://www.youtube.com/watch?v=7af1WflDD2U",
       "canonical_url": "https://youtube.com/watch?v=7af1WflDD2U",
       "published_at": "2026-12-09T22:18:23+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "NVIDIA",
@@ -2055,7 +2055,7 @@
       "source_url": "https://www.youtube.com/watch?v=-bVgfKB3t-g",
       "canonical_url": "https://youtube.com/watch?v=-bVgfKB3t-g",
       "published_at": "2026-12-09T20:36:14+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "NVIDIA",
@@ -2076,7 +2076,7 @@
       "source_url": "https://www.youtube.com/watch?v=wPoXRWqbUe4",
       "canonical_url": "https://youtube.com/watch?v=wPoXRWqbUe4",
       "published_at": "2026-12-09T17:30:50+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "NVIDIA",
@@ -2097,7 +2097,7 @@
       "source_url": "https://www.youtube.com/shorts/1gU7bYJtAag",
       "canonical_url": "https://youtube.com/shorts/1gU7bYJtAag",
       "published_at": "2026-12-09T16:41:34+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "NVIDIA",
@@ -2118,7 +2118,7 @@
       "source_url": "https://www.youtube.com/watch?v=T7MbX0Lcnrc",
       "canonical_url": "https://youtube.com/watch?v=T7MbX0Lcnrc",
       "published_at": "2026-12-09T16:33:33+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "NVIDIA",
@@ -2139,7 +2139,7 @@
       "source_url": "https://www.youtube.com/watch?v=dZ47mLPSqGY",
       "canonical_url": "https://youtube.com/watch?v=dZ47mLPSqGY",
       "published_at": "2026-12-09T16:15:32+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "NVIDIA",
@@ -2160,7 +2160,7 @@
       "source_url": "https://syntax.fm/1062",
       "canonical_url": "https://syntax.fm/1062",
       "published_at": "2026-12-09T12:00:00+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Podcasts",
       "tags": [
         "JavaScript",
@@ -2183,7 +2183,7 @@
       "source_url": "https://www.youtube.com/watch?v=onxmJeCHy3U",
       "canonical_url": "https://youtube.com/watch?v=onxmJeCHy3U",
       "published_at": "2026-12-09T07:06:29+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET",
@@ -2204,7 +2204,7 @@
       "source_url": "https://www.youtube.com/watch?v=lIhla68Z854",
       "canonical_url": "https://youtube.com/watch?v=lIhla68Z854",
       "published_at": "2026-12-09T06:50:15+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET",
@@ -2226,7 +2226,7 @@
       "source_url": "https://www.youtube.com/watch?v=wr_RP850CIY",
       "canonical_url": "https://youtube.com/watch?v=wr_RP850CIY",
       "published_at": "2026-12-09T00:00:37+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Google",
@@ -2247,7 +2247,7 @@
       "source_url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation",
       "canonical_url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation",
       "published_at": "2026-12-08T22:54:00+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Podcasts",
       "tags": [
         "AI",
@@ -2267,7 +2267,7 @@
       "source_url": "https://www.youtube.com/watch?v=rlro5E4qhkw",
       "canonical_url": "https://youtube.com/watch?v=rlro5E4qhkw",
       "published_at": "2026-12-08T17:54:40+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "NVIDIA",
@@ -2288,7 +2288,7 @@
       "source_url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
       "canonical_url": "https://youtube.com/watch?v=Np09kWcQXzU",
       "published_at": "2026-12-08T16:56:53+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "DeepMind",
@@ -2309,7 +2309,7 @@
       "source_url": "https://softwareengineeringdaily.com/podcasts/iroh-and-rethinking-the-networking-stack/",
       "canonical_url": "https://softwareengineeringdaily.com/podcasts/iroh-and-rethinking-the-networking-stack",
       "published_at": "2026-12-08T10:00:00+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Podcasts",
       "tags": [
         "software",
@@ -2329,7 +2329,7 @@
       "source_url": "https://www.youtube.com/watch?v=ffIzLfEg2zQ",
       "canonical_url": "https://youtube.com/watch?v=ffIzLfEg2zQ",
       "published_at": "2026-12-08T08:00:07+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -2351,7 +2351,7 @@
       "source_url": "https://www.youtube.com/watch?v=3GC2Km67WVk",
       "canonical_url": "https://youtube.com/watch?v=3GC2Km67WVk",
       "published_at": "2026-12-08T01:51:13+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "NVIDIA",
@@ -2372,7 +2372,7 @@
       "source_url": "https://www.youtube.com/watch?v=QBOMbphmJQI",
       "canonical_url": "https://youtube.com/watch?v=QBOMbphmJQI",
       "published_at": "2026-12-08T00:14:47+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "NVIDIA",
@@ -2393,7 +2393,7 @@
       "source_url": "https://www.youtube.com/watch?v=K-Gvgb4MZx4",
       "canonical_url": "https://youtube.com/watch?v=K-Gvgb4MZx4",
       "published_at": "2026-12-07T23:28:15+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -2414,7 +2414,7 @@
       "source_url": "https://www.youtube.com/shorts/Jq9D97LSjQg",
       "canonical_url": "https://youtube.com/shorts/Jq9D97LSjQg",
       "published_at": "2026-12-07T17:05:24+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -2435,7 +2435,7 @@
       "source_url": "https://www.youtube.com/watch?v=NU07TAN2-Co",
       "canonical_url": "https://youtube.com/watch?v=NU07TAN2-Co",
       "published_at": "2026-12-07T14:01:41+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -2456,7 +2456,7 @@
       "source_url": "https://syntax.fm/1061",
       "canonical_url": "https://syntax.fm/1061",
       "published_at": "2026-12-07T12:00:00+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Podcasts",
       "tags": [
         "JavaScript",
@@ -2479,7 +2479,7 @@
       "source_url": "https://www.youtube.com/watch?v=yZS9o1nhwBw",
       "canonical_url": "https://youtube.com/watch?v=yZS9o1nhwBw",
       "published_at": "2026-12-07T04:47:21+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "AI Launches",
       "tags": [
         "Hugging Face",
@@ -2500,7 +2500,7 @@
       "source_url": "https://www.youtube.com/shorts/QJq0GJ9Gmmw",
       "canonical_url": "https://youtube.com/shorts/QJq0GJ9Gmmw",
       "published_at": "2026-12-05T14:00:25+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",
@@ -2521,7 +2521,7 @@
       "source_url": "https://www.youtube.com/watch?v=JhXLlkHyOEY",
       "canonical_url": "https://youtube.com/watch?v=JhXLlkHyOEY",
       "published_at": "2026-12-04T22:41:25+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET",
@@ -2542,7 +2542,7 @@
       "source_url": "https://www.youtube.com/shorts/aPfqZtT6OSc",
       "canonical_url": "https://youtube.com/shorts/aPfqZtT6OSc",
       "published_at": "2026-12-04T17:30:39+00:00",
-      "fetched_at": "2026-12-21T16:27:08.123508+00:00",
+      "fetched_at": "2026-12-21T16:30:06.786546+00:00",
       "category": "Tech Talks",
       "tags": [
         "Microsoft",

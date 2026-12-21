@@ -1,19 +1,24 @@
 {
-  "generated_at": "2026-12-21T16:27:08.123508+00:00",
-  "last_successful_update": "2026-12-21T16:27:08.123508+00:00",
-  "last_attempted_update": "2026-12-21T16:27:08.123508+00:00",
+  "generated_at": "2026-12-21T16:30:06.786546+00:00",
+  "last_successful_update": "2026-12-21T16:30:06.786546+00:00",
+  "last_attempted_update": "2026-12-21T16:30:06.786546+00:00",
   "status": "live",
   "feed_stats": {
     "total_feeds": 56,
-    "successful_feeds": 54,
-    "failed_feeds": 2,
-    "total_entries": 591
+    "successful_feeds": 53,
+    "failed_feeds": 3,
+    "total_entries": 589
   },
   "failed_feeds": [
     {
       "source": "Google DeepMind",
       "url": "https://deepmind.google/blog/rss.xml",
       "error": "not well-formed (invalid token): line 1, column 0"
+    },
+    {
+      "source": "Import AI",
+      "url": "https://importai.substack.com/feed",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "CSS-Tricks",
@@ -23,10 +28,12 @@
   ],
   "failed_feed_urls": [
     "https://deepmind.google/blog/rss.xml",
+    "https://importai.substack.com/feed",
     "https://css-tricks.com/feed/"
   ],
   "notes": {
     "summarization": "gemini",
+    "gemini_budget_per_group": 5,
     "timezone": "Asia/Kolkata (IST) for UI display; stored timestamps are UTC ISO 8601"
   }
 }
