@@ -1,82 +1,210 @@
 {
-  "generated_at": null,
+  "generated_at": "2026-12-22T19:58:17.424169+00:00",
   "items": [
     {
-      "id": "pod-openai-gpt4o",
-      "title": "Introducing GPT-4o",
-      "host": "OpenAI team",
-      "publisher": "OpenAI (YouTube)",
-      "duration": "26 min",
-      "published_at": "2024-05-13T00:00:00Z",
-      "summary": "OpenAI demonstrates GPT-4o and the product direction behind faster, more natural multimodal interaction. It's worth watching to understand how model launches are presented when the focus is product experience, not just benchmarks.",
-      "source_url": "https://www.youtube.com/watch?v=DQacCB9tDaw",
+      "id": "yt-openai-dc3c3173655a1f48",
+      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+      "source": "OpenAI (YouTube)",
+      "source_url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
+      "canonical_url": "https://youtube.com/watch?v=LTjFyjJPhA0",
+      "published_at": "2026-12-22T19:48:07+00:00",
+      "fetched_at": "2026-12-22T19:58:17.424169+00:00",
       "category": "AI Launches",
-      "tags": ["OpenAI", "GPT-4o", "multimodal", "launch"],
-      "content_type": "podcast"
+      "tags": [
+        "launch",
+        "OpenAI"
+      ],
+      "description": "",
+      "summary": "What happened: OpenAI (YouTube) published “Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra”.\nIn simple words: the feed did not include enough detail for a reliable explanation.",
+      "simple_takeaway": "Why it matters: check the source only if the title is directly relevant to you.",
+      "importance": "High",
+      "reading_time": "2 min read",
+      "content_type": "youtube",
+      "host": "OpenAI (YouTube)"
     },
     {
-      "id": "pod-google-io-2024",
-      "title": "Google Keynote (Google I/O '24)",
-      "host": "Sundar Pichai and Google teams",
-      "publisher": "Google (YouTube)",
-      "duration": "110 min",
-      "published_at": "2024-05-14T00:00:00Z",
-      "summary": "Google's I/O keynote shows how AI was being woven across search, Android, and developer products. It's useful when you want the big-picture view of where a major platform is pushing its ecosystem.",
-      "source_url": "https://www.youtube.com/watch?v=XEzRZ35urlk",
+      "id": "yt-openai-f18cf817ddadb10d",
+      "title": "What's new in ChatGPT for Financial Services",
+      "source": "OpenAI (YouTube)",
+      "source_url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
+      "canonical_url": "https://youtube.com/watch?v=3Zat8CbqKqw",
+      "published_at": "2026-12-22T19:47:14+00:00",
+      "fetched_at": "2026-12-22T19:58:17.424169+00:00",
       "category": "AI Launches",
-      "tags": ["Google", "Gemini", "keynote", "AI"],
-      "content_type": "podcast"
+      "tags": [
+        "launch",
+        "OpenAI"
+      ],
+      "description": "",
+      "summary": "What happened: OpenAI (YouTube) published “What's new in ChatGPT for Financial Services”.\nIn simple words: the feed did not include enough detail for a reliable explanation.",
+      "simple_takeaway": "Why it matters: check the source only if the title is directly relevant to you.",
+      "importance": "High",
+      "reading_time": "2 min read",
+      "content_type": "youtube",
+      "host": "OpenAI (YouTube)"
     },
     {
-      "id": "pod-microsoft-build-2024",
-      "title": "Microsoft Build 2024 Opening Keynote",
-      "host": "Satya Nadella and Microsoft teams",
-      "publisher": "Microsoft (YouTube)",
-      "duration": "120 min",
-      "published_at": "2024-05-21T00:00:00Z",
-      "summary": "Microsoft's Build keynote covers Copilot, developer tooling, and the company's AI platform direction. It is a good reference for understanding how AI features are being packaged for real developer workflows.",
-      "source_url": "https://www.youtube.com/watch?v=8OviTSFqucI",
+      "id": "yt-openai-669f1d9e5e392b5e",
+      "title": "What happens when writing code gets easy?",
+      "source": "OpenAI (YouTube)",
+      "source_url": "https://www.youtube.com/shorts/XBz1yGo2NH4",
+      "canonical_url": "https://youtube.com/shorts/XBz1yGo2NH4",
+      "published_at": "2026-12-22T19:00:30+00:00",
+      "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+      "category": "AI Launches",
+      "tags": [
+        "launch"
+      ],
+      "description": "",
+      "summary": "What happened: OpenAI (YouTube) published “What happens when writing code gets easy?”.\nIn simple words: the feed did not include enough detail for a reliable explanation.",
+      "simple_takeaway": "Why it matters: check the source only if the title is directly relevant to you.",
+      "importance": "Medium",
+      "reading_time": "2 min read",
+      "content_type": "youtube",
+      "host": "OpenAI (YouTube)"
+    },
+    {
+      "id": "yt-dotnet-b23ba7dd9e5cdc70",
+      "title": "Opening Up Your App to AI Agents: A Practical Guide to MCP with .NET | Live! 360 Orlando 2026",
+      "source": ".NET (YouTube)",
+      "source_url": "https://www.youtube.com/watch?v=BjDHXmC8mWY",
+      "canonical_url": "https://youtube.com/watch?v=BjDHXmC8mWY",
+      "published_at": "2026-12-22T15:00:06+00:00",
+      "fetched_at": "2026-12-22T19:58:17.424169+00:00",
       "category": "Tech Talks",
-      "tags": ["Microsoft", "Copilot", "developer tools", "keynote"],
-      "content_type": "podcast"
+      "tags": [
+        ".NET",
+        "agents"
+      ],
+      "description": "",
+      "summary": "What happened: .NET (YouTube) published “Opening Up Your App to AI Agents: A Practical Guide to MCP with .NET | Live! 360 Orlando 2026”.\nIn simple words: the feed did not include enough detail for a reliable explanation.",
+      "simple_takeaway": "Why it matters: check the source only if the title is directly relevant to you.",
+      "importance": "High",
+      "reading_time": "2 min read",
+      "content_type": "youtube",
+      "host": ".NET (YouTube)"
     },
     {
-      "id": "pod-dotnetconf-2024",
-      "title": ".NET Conf 2024 - Keynote",
-      "host": ".NET team",
-      "publisher": "dotnet (YouTube)",
-      "duration": "75 min",
-      "published_at": "2024-11-12T00:00:00Z",
-      "summary": "The .NET Conf keynote walks through what's new in .NET 9 and the surrounding ecosystem. It's a practical watch for .NET developers who want the release highlights without reading every changelog.",
-      "source_url": "https://www.youtube.com/watch?v=ikSNL-lxolc",
+      "id": "yt-dotnet-2edf1d22eb0dbdc5",
+      "title": "Building Web Applications with ASP.NET Core | Live! 360 Orlando 2026",
+      "source": ".NET (YouTube)",
+      "source_url": "https://www.youtube.com/watch?v=UOWeBlRaCwI",
+      "canonical_url": "https://youtube.com/watch?v=UOWeBlRaCwI",
+      "published_at": "2026-12-21T15:00:16+00:00",
+      "fetched_at": "2026-12-22T19:58:17.424169+00:00",
       "category": "Tech Talks",
-      "tags": [".NET", "C#", "Aspire", "conference"],
+      "tags": [
+        ".NET"
+      ],
+      "description": "",
+      "summary": "What happened: .NET (YouTube) published “Building Web Applications with ASP.NET Core | Live! 360 Orlando 2026”.\nIn simple words: the feed did not include enough detail for a reliable explanation.",
+      "simple_takeaway": "Why it matters: check the source only if the title is directly relevant to you.",
+      "importance": "Low",
+      "reading_time": "2 min read",
+      "content_type": "youtube",
+      "host": ".NET (YouTube)"
+    },
+    {
+      "id": "pod-lex-195acde4d264209a",
+      "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+      "source": "Lex Fridman Podcast",
+      "source_url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
+      "canonical_url": "https://lexfridman.com/boris-cherny-katelyn-lesse",
+      "published_at": "2026-12-20T22:41:25+00:00",
+      "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+      "category": "Podcasts",
+      "tags": [
+        "interviews",
+        "Anthropic",
+        "agents"
+      ],
+      "description": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://lexfridman.com/boris-cherny-katelyn-lesse-transcript CONTACT LEX: Feedback – give feedback to Lex: https://lexfridman.com/survey AMA – submit questions, videos or call-in: https://lexfridman.com/ama Hiring – join our team: https://lexfridman.com/hiring Other – other ways to get in touch: https://lexfridman.com/contact EPISODE LINKS: Boris’s X: https://x.com/bcherny Katelyn’s X: https://x.com/katelyn_lesse Boris’s Website: https://borischerny.com/ Katelyn’s Website: https://katelynlesse.com Claude: https://claude.ai Claude Code: https://claude.com/product/claude-code Anthropic: https://anthropic.com SPONSORS: To support this podcast, check out our sponsors & get discounts: Crosby: AI law firm for commercial contracts. Go to https://crosby.ai/lex Shop: Turns any AI agent into your personal shopper. Go to https://shop.md/lex LMNT: Zero-sugar electrolyte drink mix. Go to https://drinklmnt.com/lex NetSuite: Business management software. Go to https://netsuite.ai/lex Plaud: AI-powered note-taking devices and software. Go to https://plaud.ai/lex Higgsfield AI: AI-based video generation, filmmaking, and creative studio. Go to https://higgsfield.ai Perplexity: AI-powered answer engine. Go to https://perplexity.ai/ OUTLINE: (00:00) – Introduction (03:04) – Sponsors, Comments, and Reflections (09:50) – Engineering behind Claude & Claude Code (11:19) – Claude writes 100% of Claude Code (25:00) – Strategies of working with Claude (35:46) – 10x to 100x programming productivity gains (1:01:24) – Multi-agent AI systems (1:14:03) – The Bitter Lesson (1:26:00) – Hiring engineers and advice for young people (1:31:57) – Claude vs competition (1:49:45) – AI swarms (1:59:22) – AI effect on jobs and meaning (2:09:40) – Harness engineering (2:29:39) – Nature of intelligence PODCAST LINKS: – Podcast Website: https://lexfridman.com/podcast – Apple Podcasts: https://apple.co/2lwqZIr – Spotify: https://open.spotify.com/episode/0t3NFoql3jFVlFW5iTWfIN – RSS: https://lexfridman.com/feed/podcast/ – Podcast Playlist: https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4 – Clips Channel: https://www.youtube.com/lexclips",
+      "summary": "What happened: Lex Fridman Podcast shared “#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming”.\nIn simple words: Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://lexfridman.com/boris-cherny-katelyn-lesse-transcript CONTACT LEX: Feedback – give feedback to Lex: https://lexfridman.com/survey AMA – submit questions, videos or call-in:.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+      "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+      "importance": "High",
+      "reading_time": "3 min read",
       "content_type": "podcast"
     },
     {
-      "id": "pod-lex-altman-sam",
-      "title": "Sam Altman: OpenAI, GPT-5, Sora, Board Saga, Elon Musk, Ilya, Power & AGI",
-      "host": "Lex Fridman",
-      "publisher": "Lex Fridman Podcast",
-      "duration": "118 min",
-      "published_at": "2024-03-18T00:00:00Z",
-      "summary": "A long-form conversation with OpenAI's CEO covering product direction, leadership, and the realities of building frontier AI. Worth it when you want context behind the headlines, not just release notes.",
-      "source_url": "https://www.youtube.com/watch?v=jvqFAi7vkBc",
+      "id": "yt-dotnet-52f2f0208547c5fb",
+      "title": "What's New in C# | Live! 360 Orlando 2026",
+      "source": ".NET (YouTube)",
+      "source_url": "https://www.youtube.com/watch?v=ML2ltqtjn8Q",
+      "canonical_url": "https://youtube.com/watch?v=ML2ltqtjn8Q",
+      "published_at": "2026-12-18T15:00:29+00:00",
+      "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+      "category": "Tech Talks",
+      "tags": [
+        ".NET"
+      ],
+      "description": "",
+      "summary": "What happened: .NET (YouTube) published “What's New in C# | Live! 360 Orlando 2026”.\nIn simple words: the feed did not include enough detail for a reliable explanation.",
+      "simple_takeaway": "Why it matters: check the source only if the title is directly relevant to you.",
+      "importance": "Low",
+      "reading_time": "2 min read",
+      "content_type": "youtube",
+      "host": ".NET (YouTube)"
+    },
+    {
+      "id": "pod-changelog-38c9581e6d346782",
+      "title": "Cooking for other cooks (Interview)",
+      "source": "The Changelog",
+      "source_url": "https://changelog.com/podcast/696",
+      "canonical_url": "https://changelog.com/podcast/696",
+      "published_at": "2026-12-17T20:00:00+00:00",
+      "fetched_at": "2026-12-22T19:58:17.424169+00:00",
       "category": "Podcasts",
-      "tags": ["OpenAI", "leadership", "AI industry", "interview"],
+      "tags": [
+        "open source",
+        "agents",
+        "cloud"
+      ],
+      "description": "Building dev tools is like cooking for other cooks. It better be good. This week I'm talking with my friend Lucas da Costa, an engineer at Resend and co-founder of Briefer, which Resend acquired. Lucas would take any excuse to write code instead of selling Briefer, and he says all that selling actually made him a better engineer. We cover why he still fixes small bugs by hand, the sixty percent of the work that isn't writing code, Resend's headless dashboard for agents, why complexity got too cheap, and his ten laws of project management.",
+      "summary": "What happened: The Changelog shared “Cooking for other cooks (Interview)”.\nIn simple words: Building dev tools is like cooking for other cooks. It better be good. This week I'm talking with my friend Lucas da Costa, an engineer at Resend and co-founder of Briefer, which Resend acquired. Lucas would take any excuse to write code instead of selling Briefer, and he says all that selling actually made him a better engineer. We cover why he still fixes small bugs by hand, the sixty percent of the work that isn't writing code, Resend's headless dashboard for agents, why complexity got too cheap, and his ten.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+      "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+      "importance": "Medium",
+      "reading_time": "2 min read",
       "content_type": "podcast"
     },
     {
-      "id": "pod-lex-dhh",
-      "title": "DHH: Future of Programming, AI, Ruby on Rails, Productivity & Parenting",
-      "host": "Lex Fridman",
-      "publisher": "Lex Fridman Podcast",
-      "duration": "340 min",
-      "published_at": "2024-07-12T00:00:00Z",
-      "summary": "DHH shares strong opinions on software craft, complexity, and how developers should think about AI tools. It's useful as a perspective check, even if you don't agree with every conclusion.",
-      "source_url": "https://www.youtube.com/watch?v=vagyIcmIGOQ",
+      "id": "pod-changelog-14ad1081ef206820",
+      "title": "Let Detail sweat the details (Interview)",
+      "source": "The Changelog",
+      "source_url": "https://changelog.com/podcast/695",
+      "canonical_url": "https://changelog.com/podcast/695",
+      "published_at": "2026-12-15T21:00:00+00:00",
+      "fetched_at": "2026-12-22T19:58:17.424169+00:00",
       "category": "Podcasts",
-      "tags": ["software", "craft", "career", "interview"],
+      "tags": [
+        "open source",
+        "Anthropic"
+      ],
+      "description": "It's fun to vibe code. It's not fun to vibe debug. This week I'm talking with Dan Robinson, founder of Detail and former CTO of Heap, about the part that comes after: the bugs. Detail grinds on your codebase every night and sends you fixes for the bugs you'll actually care about. We cover the three years of ideas that didn't land before an accidental bug finder became the product, why picking bugs is more like Netflix than Claude Code, running on open models and the cheapest compute on the planet, and why Dan says most of his ideas were stupid.",
+      "summary": "What happened: The Changelog shared “Let Detail sweat the details (Interview)”.\nIn simple words: It's fun to vibe code. It's not fun to vibe debug. This week I'm talking with Dan Robinson, founder of Detail and former CTO of Heap, about the part that comes after: the bugs. Detail grinds on your codebase every night and sends you fixes for the bugs you'll actually care about. We cover the three years of ideas that didn't land before an accidental bug finder became the product, why picking bugs is more like Netflix than Claude Code, running on open models and the cheapest compute on the planet, and why Dan says.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+      "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+      "importance": "High",
+      "reading_time": "2 min read",
+      "content_type": "podcast"
+    },
+    {
+      "id": "pod-lex-56b54b976f04a98d",
+      "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+      "source": "Lex Fridman Podcast",
+      "source_url": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
+      "canonical_url": "https://lexfridman.com/daniel-kokotajlo",
+      "published_at": "2026-12-01T22:43:29+00:00",
+      "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+      "category": "Podcasts",
+      "tags": [
+        "interviews",
+        "OpenAI",
+        "agents"
+      ],
+      "description": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep506-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://lexfridman.com/daniel-kokotajlo-transcript CONTACT LEX: Feedback – give feedback to Lex: https://lexfridman.com/survey AMA – submit questions, videos or call-in: https://lexfridman.com/ama Hiring – join our team: https://lexfridman.com/hiring Other – other ways to get in touch: https://lexfridman.com/contact EPISODE LINKS: Daniel’s X: https://x.com/dkokotajlo AI 2027: https://ai-2027.com AI 2040: https://ai-2040.com AI Futures Project: https://aifutures.org AI Futures Project Blog: https://blog.aifutures.org AI Futures Model: https://aifuturesmodel.com SPONSORS: To support this podcast, check out our sponsors & get discounts: Crosby: AI law firm for commercial contracts. Go to https://crosby.ai/lex Fin: AI agent for customer service. Go to https://fin.ai/lex LMNT: Zero-sugar electrolyte drink mix. Go to https://drinklmnt.com/lex Wispr Flow: AI-powered voice dictation app. Go to https://wisprflow.ai/lex Shop: Turns any AI agent into your personal shopper. Go to https://shop.md/lex Perplexity: AI-powered answer engine. Go to https://perplexity.ai/ OUTLINE: (00:00) – Introduction (02:26) – Sponsors, Comments, and Reflections (10:35) – Details of AI swarm attack (39:21) – Nightmare scenario for future of AI (1:00:32) – Leaving OpenAI (1:15:57) – AI taking human jobs (1:31:00) – AI creating a permanent dictatorship (1:46:11) – US-China AI race (2:23:10) – Point of no return by 2028 (2:36:14) – AI war games (2:48:19) – A crisis of meaning (3:14:53) – Consciousness (3:18:49) – Predicting the future of humanity (3:32:05) – The great filter and alien civilizations (3:41:41) – The nature of good and evil PODCAST LINKS: – Podcast Website: https://lexfridman.com/podcast – Apple Podcasts: https://apple.co/2lwqZIr – Spotify: https://open.spotify.com/episode/7Cc2IgwpnRm2OS32OWIPqX – RSS: https://lexfridman.com/feed/podcast/ – Podcast Playlist: https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4 – Clips Channel: https://www.youtube.com/lexclips",
+      "summary": "What happened: Lex Fridman Podcast shared “#506 – Threat of Superintelligent AI and the Future of Human Civilization”.\nIn simple words: Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep506-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://lexfridman.com/daniel-kokotajlo-transcript CONTACT LEX: Feedback – give feedback to Lex:.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+      "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+      "importance": "High",
+      "reading_time": "3 min read",
       "content_type": "podcast"
     },
     {
@@ -89,7 +217,12 @@
       "summary": "Karpathy gives a practical walkthrough of how to use LLMs in everyday work, including strengths, weaknesses, and mental models. It's valuable because it focuses on real usage patterns rather than hype.",
       "source_url": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
       "category": "Tech Talks",
-      "tags": ["LLM", "productivity", "practical AI", "workflow"],
+      "tags": [
+        "LLM",
+        "productivity",
+        "practical AI",
+        "workflow"
+      ],
       "content_type": "podcast"
     },
     {
@@ -102,7 +235,30 @@
       "summary": "Gergely Orosz discusses trends shaping software engineering work, hiring, and team expectations. It's a good listen for grounding career decisions in what's actually happening in the industry.",
       "source_url": "https://www.youtube.com/@pragmaticengineer/podcasts",
       "category": "Podcasts",
-      "tags": ["career", "software engineering", "industry", "podcast"],
+      "tags": [
+        "career",
+        "software engineering",
+        "industry",
+        "podcast"
+      ],
+      "content_type": "podcast"
+    },
+    {
+      "id": "pod-dotnetconf-2024",
+      "title": ".NET Conf 2024 - Keynote",
+      "host": ".NET team",
+      "publisher": "dotnet (YouTube)",
+      "duration": "75 min",
+      "published_at": "2024-11-12T00:00:00Z",
+      "summary": "The .NET Conf keynote walks through what's new in .NET 9 and the surrounding ecosystem. It's a practical watch for .NET developers who want the release highlights without reading every changelog.",
+      "source_url": "https://www.youtube.com/watch?v=ikSNL-lxolc",
+      "category": "Tech Talks",
+      "tags": [
+        ".NET",
+        "C#",
+        "Aspire",
+        "conference"
+      ],
       "content_type": "podcast"
     },
     {
@@ -115,7 +271,30 @@
       "summary": "Vercel's keynote highlights where the Next.js and React ecosystem is heading, including performance and developer experience changes. It's useful for frontend developers tracking the practical direction of the web stack.",
       "source_url": "https://www.youtube.com/watch?v=19g66ezsKAg",
       "category": "Tech Talks",
-      "tags": ["Next.js", "React", "frontend", "web"],
+      "tags": [
+        "Next.js",
+        "React",
+        "frontend",
+        "web"
+      ],
+      "content_type": "podcast"
+    },
+    {
+      "id": "pod-lex-dhh",
+      "title": "DHH: Future of Programming, AI, Ruby on Rails, Productivity & Parenting",
+      "host": "Lex Fridman",
+      "publisher": "Lex Fridman Podcast",
+      "duration": "340 min",
+      "published_at": "2024-07-12T00:00:00Z",
+      "summary": "DHH shares strong opinions on software craft, complexity, and how developers should think about AI tools. It's useful as a perspective check, even if you don't agree with every conclusion.",
+      "source_url": "https://www.youtube.com/watch?v=vagyIcmIGOQ",
+      "category": "Podcasts",
+      "tags": [
+        "software",
+        "craft",
+        "career",
+        "interview"
+      ],
       "content_type": "podcast"
     },
     {
@@ -128,7 +307,84 @@
       "summary": "A snapshot of how engineers are actually building with LLMs, agents, and evals in products. It's worth watching if you want practical engineering perspective instead of pure research news.",
       "source_url": "https://www.youtube.com/watch?v=5zE2sMka620",
       "category": "Tech Talks",
-      "tags": ["AI engineering", "agents", "LLM", "conference"],
+      "tags": [
+        "AI engineering",
+        "agents",
+        "LLM",
+        "conference"
+      ],
+      "content_type": "podcast"
+    },
+    {
+      "id": "pod-microsoft-build-2024",
+      "title": "Microsoft Build 2024 Opening Keynote",
+      "host": "Satya Nadella and Microsoft teams",
+      "publisher": "Microsoft (YouTube)",
+      "duration": "120 min",
+      "published_at": "2024-05-21T00:00:00Z",
+      "summary": "Microsoft's Build keynote covers Copilot, developer tooling, and the company's AI platform direction. It is a good reference for understanding how AI features are being packaged for real developer workflows.",
+      "source_url": "https://www.youtube.com/watch?v=8OviTSFqucI",
+      "category": "Tech Talks",
+      "tags": [
+        "Microsoft",
+        "Copilot",
+        "developer tools",
+        "keynote"
+      ],
+      "content_type": "podcast"
+    },
+    {
+      "id": "pod-google-io-2024",
+      "title": "Google Keynote (Google I/O '24)",
+      "host": "Sundar Pichai and Google teams",
+      "publisher": "Google (YouTube)",
+      "duration": "110 min",
+      "published_at": "2024-05-14T00:00:00Z",
+      "summary": "Google's I/O keynote shows how AI was being woven across search, Android, and developer products. It's useful when you want the big-picture view of where a major platform is pushing its ecosystem.",
+      "source_url": "https://www.youtube.com/watch?v=XEzRZ35urlk",
+      "category": "AI Launches",
+      "tags": [
+        "Google",
+        "Gemini",
+        "keynote",
+        "AI"
+      ],
+      "content_type": "podcast"
+    },
+    {
+      "id": "pod-openai-gpt4o",
+      "title": "Introducing GPT-4o",
+      "host": "OpenAI team",
+      "publisher": "OpenAI (YouTube)",
+      "duration": "26 min",
+      "published_at": "2024-05-13T00:00:00Z",
+      "summary": "OpenAI demonstrates GPT-4o and the product direction behind faster, more natural multimodal interaction. It's worth watching to understand how model launches are presented when the focus is product experience, not just benchmarks.",
+      "source_url": "https://www.youtube.com/watch?v=DQacCB9tDaw",
+      "category": "AI Launches",
+      "tags": [
+        "OpenAI",
+        "GPT-4o",
+        "multimodal",
+        "launch"
+      ],
+      "content_type": "podcast"
+    },
+    {
+      "id": "pod-lex-altman-sam",
+      "title": "Sam Altman: OpenAI, GPT-5, Sora, Board Saga, Elon Musk, Ilya, Power & AGI",
+      "host": "Lex Fridman",
+      "publisher": "Lex Fridman Podcast",
+      "duration": "118 min",
+      "published_at": "2024-03-18T00:00:00Z",
+      "summary": "A long-form conversation with OpenAI's CEO covering product direction, leadership, and the realities of building frontier AI. Worth it when you want context behind the headlines, not just release notes.",
+      "source_url": "https://www.youtube.com/watch?v=jvqFAi7vkBc",
+      "category": "Podcasts",
+      "tags": [
+        "OpenAI",
+        "leadership",
+        "AI industry",
+        "interview"
+      ],
       "content_type": "podcast"
     }
   ]

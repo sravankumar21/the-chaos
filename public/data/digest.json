@@ -1,31 +1,207 @@
 {
-  "generated_at": null,
+  "generated_at": "2026-12-22T19:58:17.424169+00:00",
   "highlights": [
-    "ai-2024-openai-o1",
-    "dev-2024-dotnet9",
-    "ai-2024-anthropic-computer-use"
+    "openai-news-d7ab761c058731c1",
+    "huggingface-blog-f3c4deba51489206",
+    "dotnet-blog-1ed9160824a29d29"
   ],
   "categories": {
     "ai": [
       {
-        "id": "ai-2024-openai-o1",
-        "title": "Introducing OpenAI o1: reasoning models for harder problems",
+        "id": "openai-news-d7ab761c058731c1",
+        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
         "source": "OpenAI",
-        "source_url": "https://openai.com/index/introducing-openai-o1-preview/",
-        "published_at": "2024-09-12T00:00:00Z",
+        "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "published_at": "2026-12-22T19:00:00+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "category": "AI News",
+        "tags": [
+          "OpenAI"
+        ],
+        "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+        "summary": "What happened: OpenAI shared “The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra”.\nIn simple words: Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "openai-news-d78eaf6e325c95dc",
+        "title": "An update on OpenAI’s approach to safety cases",
+        "source": "OpenAI",
+        "source_url": "https://openai.com/index/openai-safety-cases-update",
+        "canonical_url": "https://openai.com/index/openai-safety-cases-update",
+        "published_at": "2026-12-22T12:00:00+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "category": "AI News",
+        "tags": [
+          "OpenAI"
+        ],
+        "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+        "summary": "What happened: OpenAI shared “An update on OpenAI’s approach to safety cases”.\nIn simple words: OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "latent-space-4046ae414cae566f",
+        "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+        "source": "Latent Space",
+        "source_url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+        "canonical_url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
+        "published_at": "2026-12-22T03:18:21+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "category": "AI News",
+        "tags": [
+          "AI engineering",
+          "Anthropic",
+          "LLM"
+        ],
+        "description": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+        "summary": "What happened: Latent Space shared “[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy”.\nIn simple words: December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "openai-news-8cfa8243d149d2aa",
+        "title": "Opening an OpenAI Office in Canada",
+        "source": "OpenAI",
+        "source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "canonical_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "published_at": "2026-12-22T00:00:00+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "category": "AI News",
+        "tags": [
+          "OpenAI"
+        ],
+        "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+        "summary": "What happened: OpenAI shared “Opening an OpenAI Office in Canada”.\nIn simple words: OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "Medium",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "latent-space-ab4c387cc8dc5dff",
+        "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+        "source": "Latent Space",
+        "source_url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+        "canonical_url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
+        "published_at": "2026-12-21T19:58:55+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "category": "AI News",
+        "tags": [
+          "AI engineering",
+          "agents"
+        ],
+        "description": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+        "summary": "What happened: Latent Space shared “How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator”.\nIn simple words: How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "huggingface-blog-0e071c82d46b969f",
+        "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "source": "Hugging Face",
+        "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "canonical_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "published_at": "2026-12-21T18:12:39+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "category": "AI News",
+        "tags": [
+          "open models"
+        ],
+        "description": "",
+        "summary": "What happened: Hugging Face published “Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters”.\nIn simple words: the feed did not include enough detail for a reliable explanation.",
+        "simple_takeaway": "Why it matters: check the source only if the title is directly relevant to you.",
+        "importance": "Medium",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "huggingface-blog-13eda3be1728c6c0",
+        "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "source": "Hugging Face",
+        "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "canonical_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "published_at": "2026-12-21T17:08:49+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "category": "AI News",
+        "tags": [
+          "open models",
+          "agents"
+        ],
+        "description": "",
+        "summary": "What happened: Hugging Face published “From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano”.\nIn simple words: the feed did not include enough detail for a reliable explanation.",
+        "simple_takeaway": "Why it matters: check the source only if the title is directly relevant to you.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "latent-space-aa767ca3c1afcbb6",
+        "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+        "source": "Latent Space",
+        "source_url": "https://latent.space/p/yc-ai/",
+        "canonical_url": "https://latent.space/p/yc-ai",
+        "published_at": "2026-12-21T16:00:00+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "category": "AI News",
+        "tags": [
+          "AI engineering"
+        ],
+        "description": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
+        "summary": "What happened: Latent Space shared “How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed”.\nIn simple words: The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "Medium",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "huggingface-blog-f3c4deba51489206",
+        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "source": "Hugging Face",
+        "source_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "canonical_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "published_at": "2026-12-18T00:00:00+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "category": "AI News",
+        "tags": [
+          "open models",
+          "agents"
+        ],
+        "description": "",
+        "summary": "What happened: Hugging Face published “The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level”.\nIn simple words: the feed did not include enough detail for a reliable explanation.",
+        "simple_takeaway": "Why it matters: check the source only if the title is directly relevant to you.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "ai-2024-google-gemini-2",
+        "title": "Introducing Gemini 2.0: our new AI model for the agentic era",
+        "source": "Google",
+        "source_url": "https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/",
+        "published_at": "2024-12-11T00:00:00Z",
         "fetched_at": null,
         "category": "AI News",
         "tags": [
-          "OpenAI",
-          "reasoning",
-          "LLM",
-          "models"
+          "Google",
+          "Gemini",
+          "agents",
+          "multimodal"
         ],
-        "description": "OpenAI introduced o1, a model trained to spend more time reasoning through problems before responding.",
-        "summary": "What happened: OpenAI released the o1 model series, which is designed to reason step by step on harder tasks in science, coding, and math.\nIn simple words: The announcement explains how the model performs on benchmarks and where it is meant to be stronger than previous general-purpose chat models.\nSimple example: use this as context, not as something you must act on today.",
-        "simple_takeaway": "Why it matters: Reasoning-focused models are becoming a practical option for harder coding and problem-solving tasks, not just chat.",
+        "description": "Google announced Gemini 2.0 and described its focus on agentic and multimodal capabilities.",
+        "summary": "What happened: Google introduced Gemini 2.0 as a model built for more agentic experiences, with improvements in multimodal understanding and tool use.\nIn simple words: The post also outlines how Google plans to bring these capabilities into products and developer tools.\nSimple example: use this as context, not as something you must act on today.",
+        "simple_takeaway": "Why it matters: Big AI platforms are betting on agents that can take actions, so expect more APIs and product features built around tool use.",
         "importance": "High",
-        "reading_time": "4 min read",
+        "reading_time": "5 min read",
         "content_type": "article"
       },
       {
@@ -50,23 +226,44 @@
         "content_type": "article"
       },
       {
-        "id": "ai-2024-google-gemini-2",
-        "title": "Introducing Gemini 2.0: our new AI model for the agentic era",
-        "source": "Google",
-        "source_url": "https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/",
-        "published_at": "2024-12-11T00:00:00Z",
+        "id": "ai-2024-openai-o1",
+        "title": "Introducing OpenAI o1: reasoning models for harder problems",
+        "source": "OpenAI",
+        "source_url": "https://openai.com/index/introducing-openai-o1-preview/",
+        "published_at": "2024-09-12T00:00:00Z",
         "fetched_at": null,
         "category": "AI News",
         "tags": [
-          "Google",
-          "Gemini",
-          "agents",
-          "multimodal"
+          "OpenAI",
+          "reasoning",
+          "LLM",
+          "models"
         ],
-        "description": "Google announced Gemini 2.0 and described its focus on agentic and multimodal capabilities.",
-        "summary": "What happened: Google introduced Gemini 2.0 as a model built for more agentic experiences, with improvements in multimodal understanding and tool use.\nIn simple words: The post also outlines how Google plans to bring these capabilities into products and developer tools.\nSimple example: use this as context, not as something you must act on today.",
-        "simple_takeaway": "Why it matters: Big AI platforms are betting on agents that can take actions, so expect more APIs and product features built around tool use.",
+        "description": "OpenAI introduced o1, a model trained to spend more time reasoning through problems before responding.",
+        "summary": "What happened: OpenAI released the o1 model series, which is designed to reason step by step on harder tasks in science, coding, and math.\nIn simple words: The announcement explains how the model performs on benchmarks and where it is meant to be stronger than previous general-purpose chat models.\nSimple example: use this as context, not as something you must act on today.",
+        "simple_takeaway": "Why it matters: Reasoning-focused models are becoming a practical option for harder coding and problem-solving tasks, not just chat.",
         "importance": "High",
+        "reading_time": "4 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "ai-2024-nist-ai-rmf",
+        "title": "AI Risk Management Framework",
+        "source": "NIST",
+        "source_url": "https://www.nist.gov/itl/ai-risk-management-framework",
+        "published_at": "2024-07-26T00:00:00Z",
+        "fetched_at": null,
+        "category": "AI News",
+        "tags": [
+          "policy",
+          "safety",
+          "governance",
+          "risk"
+        ],
+        "description": "NIST's framework for managing risks in AI systems.",
+        "summary": "What happened: NIST provides a voluntary framework to help organizations map, measure, manage, and govern risks in AI systems.\nIn simple words: It is useful as a practical reference when teams need to think beyond model demos and consider real-world impact.\nSimple example: use this as context, not as something you must act on today.",
+        "simple_takeaway": "Why it matters: As AI features ship to real users, having a basic risk and governance checklist becomes part of responsible engineering.",
+        "importance": "Medium",
         "reading_time": "5 min read",
         "content_type": "article"
       },
@@ -111,49 +308,205 @@
         "importance": "Medium",
         "reading_time": "6 min read",
         "content_type": "article"
-      },
-      {
-        "id": "ai-2024-nist-ai-rmf",
-        "title": "AI Risk Management Framework",
-        "source": "NIST",
-        "source_url": "https://www.nist.gov/itl/ai-risk-management-framework",
-        "published_at": "2024-07-26T00:00:00Z",
-        "fetched_at": null,
-        "category": "AI News",
-        "tags": [
-          "policy",
-          "safety",
-          "governance",
-          "risk"
-        ],
-        "description": "NIST's framework for managing risks in AI systems.",
-        "summary": "What happened: NIST provides a voluntary framework to help organizations map, measure, manage, and govern risks in AI systems.\nIn simple words: It is useful as a practical reference when teams need to think beyond model demos and consider real-world impact.\nSimple example: use this as context, not as something you must act on today.",
-        "simple_takeaway": "Why it matters: As AI features ship to real users, having a basic risk and governance checklist becomes part of responsible engineering.",
-        "importance": "Medium",
-        "reading_time": "5 min read",
-        "content_type": "article"
       }
     ],
     "dev": [
       {
-        "id": "dev-2024-dotnet9",
-        "title": "Announcing .NET 9",
-        "source": "Microsoft .NET Blog",
-        "source_url": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-9/",
-        "published_at": "2024-11-12T00:00:00Z",
-        "fetched_at": null,
+        "id": "cloudflare-blog-afd325df965dd1b7",
+        "title": "How we built UDP flood protection for Cloudflare Realtime",
+        "source": "Cloudflare Blog",
+        "source_url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+        "canonical_url": "https://blog.cloudflare.com/dos-protection-stun-turn",
+        "published_at": "2026-12-22T18:28:16+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
         "category": "Software & Dev",
         "tags": [
-          ".NET",
-          "C#",
-          "performance",
-          "backend"
+          "infrastructure",
+          "cloud",
+          "performance"
         ],
-        "description": "Microsoft announced .NET 9 with updates across runtime, libraries, and SDK tooling.",
-        "summary": "What happened: The .NET 9 release highlights performance improvements, library updates, and developer tooling changes across the platform.\nIn simple words: It gives .NET developers a clear view of what is production-ready and what to evaluate for upgrades.\nSimple example: use this as context, not as something you must act on today.",
-        "simple_takeaway": "Why it matters: If you work in .NET, this is the baseline release to review for performance gains and upgrade planning.",
+        "description": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+        "summary": "What happened: Cloudflare Blog shared “How we built UDP flood protection for Cloudflare Realtime”.\nIn simple words: Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "Medium",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "cloudflare-blog-8a12011fd1c08e6e",
+        "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+        "source": "Cloudflare Blog",
+        "source_url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+        "canonical_url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+        "published_at": "2026-12-22T17:10:18+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "category": "Software & Dev",
+        "tags": [
+          "infrastructure",
+          "agents"
+        ],
+        "description": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+        "summary": "What happened: Cloudflare Blog shared “Lessons from the front lines: Defending against AI-powered cyber attacks”.\nIn simple words: Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
         "importance": "High",
-        "reading_time": "6 min read",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "github-blog-95a10b5d1a999194",
+        "title": "What if your data analytics agent can learn in between requests?",
+        "source": "GitHub Blog",
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+        "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+        "published_at": "2026-12-22T16:00:00+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "category": "Software & Dev",
+        "tags": [
+          "GitHub",
+          "agents"
+        ],
+        "description": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+        "summary": "What happened: GitHub Blog shared “What if your data analytics agent can learn in between requests?”.\nIn simple words: This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "Medium",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "dotnet-blog-c816e9e68e3bd32d",
+        "title": "QR scanning, photo effects, and live filters in CameraView v9",
+        "source": "Microsoft .NET Blog",
+        "source_url": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/",
+        "canonical_url": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9",
+        "published_at": "2026-12-21T18:05:00+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "category": "Software & Dev",
+        "tags": [
+          ".NET"
+        ],
+        "description": "Scan QR codes, resize captured photos, and filter the live viewfinder with CameraView v9.0.0 for .NET MAUI. The post QR scanning, photo effects, and live filters in CameraView v9 appeared first on .NET Blog .",
+        "summary": "What happened: Microsoft .NET Blog shared “QR scanning, photo effects, and live filters in CameraView v9”.\nIn simple words: Scan QR codes, resize captured photos, and filter the live viewfinder with CameraView v9.0.0 for .NET MAUI. The post QR scanning, photo effects, and live filters in CameraView v9 appeared first on .NET Blog .\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "Medium",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "github-blog-7ed3b242ae93520d",
+        "title": "Highlights from Git 2.98",
+        "source": "GitHub Blog",
+        "source_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+        "canonical_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+        "published_at": "2026-12-21T17:30:16+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "category": "Software & Dev",
+        "tags": [
+          "GitHub",
+          "performance"
+        ],
+        "description": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+        "summary": "What happened: GitHub Blog shared “Highlights from Git 2.98”.\nIn simple words: Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "Medium",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "github-blog-06d4d79eed7637c4",
+        "title": "These are the Copilot skills GitHub employees use every day",
+        "source": "GitHub Blog",
+        "source_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+        "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+        "published_at": "2026-12-21T16:00:00+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "category": "Software & Dev",
+        "tags": [
+          "GitHub"
+        ],
+        "description": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+        "summary": "What happened: GitHub Blog shared “These are the Copilot skills GitHub employees use every day”.\nIn simple words: Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "Medium",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "cloudflare-blog-468f3c4738755761",
+        "title": "Introducing global rate limiting",
+        "source": "Cloudflare Blog",
+        "source_url": "https://blog.cloudflare.com/global-rate-limiting/",
+        "canonical_url": "https://blog.cloudflare.com/global-rate-limiting",
+        "published_at": "2026-12-21T14:00:00+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "category": "Software & Dev",
+        "tags": [
+          "infrastructure",
+          "cloud",
+          "performance"
+        ],
+        "description": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+        "summary": "What happened: Cloudflare Blog shared “Introducing global rate limiting”.\nIn simple words: Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "dotnet-blog-1ed9160824a29d29",
+        "title": "What’s new for AI in .NET 11",
+        "source": "Microsoft .NET Blog",
+        "source_url": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/",
+        "canonical_url": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11",
+        "published_at": "2026-12-17T18:05:00+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "category": "Software & Dev",
+        "tags": [
+          ".NET"
+        ],
+        "description": "The .NET AI building blocks grew beyond chat in the .NET 11 release cycle. See what's new for models, decisions, documents, vector data, speech, tools, and MCP. The post What’s new for AI in .NET 11 appeared first on .NET Blog .",
+        "summary": "What happened: Microsoft .NET Blog shared “What’s new for AI in .NET 11”.\nIn simple words: The .NET AI building blocks grew beyond chat in the .NET 11 release cycle. See what's new for models, decisions, documents, vector data, speech, tools, and MCP. The post What’s new for AI in .NET 11 appeared first on .NET Blog .\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "dotnet-blog-c6a77e25955a33ef",
+        "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
+        "source": "Microsoft .NET Blog",
+        "source_url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
+        "canonical_url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview",
+        "published_at": "2026-12-15T18:05:00+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "category": "Software & Dev",
+        "tags": [
+          ".NET"
+        ],
+        "description": "Meet IDecisionClient, an experimental .NET API for decision models. Ask a model a fixed set of questions and get a probability for each option you give it, from a hosted or local provider. The post Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET appeared first on .NET Blog .",
+        "summary": "What happened: Microsoft .NET Blog shared “Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET”.\nIn simple words: Meet IDecisionClient, an experimental .NET API for decision models. Ask a model a fixed set of questions and get a probability for each option you give it, from a hosted or local provider. The post Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET appeared first on .NET Blog .\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "react-blog-506478dbe5d010d0",
+        "title": "Denial of Service and Source Code Exposure in React Server Components",
+        "source": "React Blog",
+        "source_url": "https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components",
+        "canonical_url": "https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components",
+        "published_at": "2025-12-11T00:00:00+00:00",
+        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "category": "Software & Dev",
+        "tags": [
+          "React",
+          "security"
+        ],
+        "description": "Security researchers have found and disclosed two additional vulnerabilities in React Server Components while attempting to exploit the patches in last week’s critical vulnerability. High vulnerability Denial of Service (CVE-2025-55184), and medium vulnerability Source Code Exposure (CVE-2025-55183)",
+        "summary": "What happened: React Blog shared “Denial of Service and Source Code Exposure in React Server Components”.\nIn simple words: Security researchers have found and disclosed two additional vulnerabilities in React Server Components while attempting to exploit the patches in last week’s critical vulnerability. High vulnerability Denial of Service (CVE-2025-55184), and medium vulnerability Source Code Exposure (CVE-2025-55183).\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "High",
+        "reading_time": "2 min read",
         "content_type": "article"
       },
       {
@@ -178,6 +531,27 @@
         "content_type": "article"
       },
       {
+        "id": "dev-2024-dotnet9",
+        "title": "Announcing .NET 9",
+        "source": "Microsoft .NET Blog",
+        "source_url": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-9/",
+        "published_at": "2024-11-12T00:00:00Z",
+        "fetched_at": null,
+        "category": "Software & Dev",
+        "tags": [
+          ".NET",
+          "C#",
+          "performance",
+          "backend"
+        ],
+        "description": "Microsoft announced .NET 9 with updates across runtime, libraries, and SDK tooling.",
+        "summary": "What happened: The .NET 9 release highlights performance improvements, library updates, and developer tooling changes across the platform.\nIn simple words: It gives .NET developers a clear view of what is production-ready and what to evaluate for upgrades.\nSimple example: use this as context, not as something you must act on today.",
+        "simple_takeaway": "Why it matters: If you work in .NET, this is the baseline release to review for performance gains and upgrade planning.",
+        "importance": "High",
+        "reading_time": "6 min read",
+        "content_type": "article"
+      },
+      {
         "id": "dev-2024-github-octoverse",
         "title": "Octoverse: AI leads Python to top language as the number of global developers surges",
         "source": "GitHub Blog",
@@ -196,27 +570,6 @@
         "simple_takeaway": "Why it matters: Developer trends are a useful sanity check when choosing what skills and tools are gaining real adoption.",
         "importance": "Medium",
         "reading_time": "6 min read",
-        "content_type": "article"
-      },
-      {
-        "id": "dev-2024-architecture-martin-fowler",
-        "title": "Microservices Guide",
-        "source": "martinfowler.com",
-        "source_url": "https://martinfowler.com/microservices/",
-        "published_at": "2024-01-10T00:00:00Z",
-        "fetched_at": null,
-        "category": "Software & Dev",
-        "tags": [
-          "architecture",
-          "microservices",
-          "system design",
-          "backend"
-        ],
-        "description": "A curated guide to microservices concepts, trade-offs, and patterns.",
-        "summary": "What happened: Martin Fowler's microservices guide collects key articles that explain when microservices help, when they hurt, and what foundational capabilities teams need.\nIn simple words: It is a grounded reference for architecture decisions beyond hype.\nSimple example: use this as context, not as something you must act on today.",
-        "simple_takeaway": "Why it matters: Use microservices for real organizational or scaling needs, not as a default starting point for every project.",
-        "importance": "Medium",
-        "reading_time": "8 min read",
         "content_type": "article"
       },
       {
@@ -259,6 +612,27 @@
         "simple_takeaway": "Why it matters: Knowing the common security failure patterns helps you prevent bugs that are much more expensive than normal feature bugs.",
         "importance": "High",
         "reading_time": "6 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "dev-2024-architecture-martin-fowler",
+        "title": "Microservices Guide",
+        "source": "martinfowler.com",
+        "source_url": "https://martinfowler.com/microservices/",
+        "published_at": "2024-01-10T00:00:00Z",
+        "fetched_at": null,
+        "category": "Software & Dev",
+        "tags": [
+          "architecture",
+          "microservices",
+          "system design",
+          "backend"
+        ],
+        "description": "A curated guide to microservices concepts, trade-offs, and patterns.",
+        "summary": "What happened: Martin Fowler's microservices guide collects key articles that explain when microservices help, when they hurt, and what foundational capabilities teams need.\nIn simple words: It is a grounded reference for architecture decisions beyond hype.\nSimple example: use this as context, not as something you must act on today.",
+        "simple_takeaway": "Why it matters: Use microservices for real organizational or scaling needs, not as a default starting point for every project.",
+        "importance": "Medium",
+        "reading_time": "8 min read",
         "content_type": "article"
       }
     ]
