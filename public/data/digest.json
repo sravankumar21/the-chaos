@@ -1,12 +1,71 @@
 {
-  "generated_at": "2026-12-22T19:58:17.424169+00:00",
+  "generated_at": "2026-12-23T19:39:26.304702+00:00",
   "highlights": [
     "openai-news-d7ab761c058731c1",
     "huggingface-blog-f3c4deba51489206",
-    "dotnet-blog-1ed9160824a29d29"
+    "cloudflare-blog-a6cd788b493192db"
   ],
   "categories": {
     "ai": [
+      {
+        "id": "latent-space-fe46cfa2806699b2",
+        "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+        "source": "Latent Space",
+        "source_url": "https://latent.space/p/openai-agentic-modes/",
+        "canonical_url": "https://latent.space/p/openai-agentic-modes",
+        "published_at": "2026-12-23T15:00:00+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "category": "AI News",
+        "tags": [
+          "AI engineering",
+          "OpenAI",
+          "agents"
+        ],
+        "description": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+        "summary": "What happened: Latent Space shared “OpenAI Best Practices for Persistent Mode, Skydive and Dots”.\nIn simple words: We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "latent-space-ee55bd42ea4558e7",
+        "title": "[AINews] The $100M market for your company's data",
+        "source": "Latent Space",
+        "source_url": "https://latent.space/p/ainews-openhands-micro1/",
+        "canonical_url": "https://latent.space/p/ainews-openhands-micro1",
+        "published_at": "2026-12-23T07:44:11+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "category": "AI News",
+        "tags": [
+          "AI engineering"
+        ],
+        "description": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+        "summary": "What happened: Latent Space shared “[AINews] The $100M market for your company's data”.\nIn simple words: December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "Medium",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "openai-news-7fa5d1cf6ff1d14d",
+        "title": "Animating worlds",
+        "source": "OpenAI",
+        "source_url": "https://openai.com/index/animating-worlds",
+        "canonical_url": "https://openai.com/index/animating-worlds",
+        "published_at": "2026-12-23T00:00:00+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "category": "AI News",
+        "tags": [
+          "OpenAI"
+        ],
+        "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "summary": "What happened: OpenAI shared “Animating worlds”.\nIn simple words: A deeper preview of how artists can use AI to create and refine fully editable animations.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
       {
         "id": "openai-news-d7ab761c058731c1",
         "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -14,7 +73,7 @@
         "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
         "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
         "published_at": "2026-12-22T19:00:00+00:00",
-        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
         "category": "AI News",
         "tags": [
           "OpenAI"
@@ -27,13 +86,35 @@
         "content_type": "article"
       },
       {
+        "id": "deepmind-blog-63e91757e67d1902",
+        "title": "Bringing real-time security oversight to AI agents",
+        "source": "Google DeepMind",
+        "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "canonical_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+        "published_at": "2026-12-22T14:02:46+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "category": "AI News",
+        "tags": [
+          "DeepMind",
+          "Google",
+          "agents",
+          "security"
+        ],
+        "description": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+        "summary": "What happened: Google DeepMind shared “Bringing real-time security oversight to AI agents”.\nIn simple words: An early assessment of Google DeepMind’s built-in security oversight agent.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
         "id": "openai-news-d78eaf6e325c95dc",
         "title": "An update on OpenAI’s approach to safety cases",
         "source": "OpenAI",
         "source_url": "https://openai.com/index/openai-safety-cases-update",
         "canonical_url": "https://openai.com/index/openai-safety-cases-update",
         "published_at": "2026-12-22T12:00:00+00:00",
-        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
         "category": "AI News",
         "tags": [
           "OpenAI"
@@ -52,7 +133,7 @@
         "source_url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
         "canonical_url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
         "published_at": "2026-12-22T03:18:21+00:00",
-        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
         "category": "AI News",
         "tags": [
           "AI engineering",
@@ -112,7 +193,7 @@
         "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
         "canonical_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
         "published_at": "2026-12-21T18:12:39+00:00",
-        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
         "category": "AI News",
         "tags": [
           "open models"
@@ -131,7 +212,7 @@
         "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
         "canonical_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
         "published_at": "2026-12-21T17:08:49+00:00",
-        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
         "category": "AI News",
         "tags": [
           "open models",
@@ -170,7 +251,7 @@
         "source_url": "https://huggingface.co/blog/qwen4-harness-adapters",
         "canonical_url": "https://huggingface.co/blog/qwen4-harness-adapters",
         "published_at": "2026-12-18T00:00:00+00:00",
-        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
         "category": "AI News",
         "tags": [
           "open models",
@@ -180,6 +261,46 @@
         "summary": "What happened: Hugging Face published “The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level”.\nIn simple words: the feed did not include enough detail for a reliable explanation.",
         "simple_takeaway": "Why it matters: check the source only if the title is directly relevant to you.",
         "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "deepmind-blog-e4a8b9a0ea32fc69",
+        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "source": "Google DeepMind",
+        "source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+        "canonical_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+        "published_at": "2026-12-16T20:03:38+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "category": "AI News",
+        "tags": [
+          "DeepMind",
+          "Google"
+        ],
+        "description": "",
+        "summary": "What happened: Google DeepMind published “Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1”.\nIn simple words: the feed did not include enough detail for a reliable explanation.",
+        "simple_takeaway": "Why it matters: check the source only if the title is directly relevant to you.",
+        "importance": "Medium",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "deepmind-blog-a712202feb378ec8",
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "source": "Google DeepMind",
+        "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        "canonical_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+        "published_at": "2026-12-16T16:00:35+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "category": "AI News",
+        "tags": [
+          "DeepMind",
+          "Google"
+        ],
+        "description": "",
+        "summary": "What happened: Google DeepMind published “Advancing frontier cyber defense with Gemini Titanium”.\nIn simple words: the feed did not include enough detail for a reliable explanation.",
+        "simple_takeaway": "Why it matters: check the source only if the title is directly relevant to you.",
+        "importance": "Low",
         "reading_time": "2 min read",
         "content_type": "article"
       },
@@ -312,13 +433,34 @@
     ],
     "dev": [
       {
+        "id": "cloudflare-blog-a6cd788b493192db",
+        "title": "Introducing Autonomous WAF: The attack is in the pattern",
+        "source": "Cloudflare Blog",
+        "source_url": "https://blog.cloudflare.com/autonomous-waf/",
+        "canonical_url": "https://blog.cloudflare.com/autonomous-waf",
+        "published_at": "2026-12-22T20:50:57+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "category": "Software & Dev",
+        "tags": [
+          "infrastructure",
+          "agents",
+          "cloud"
+        ],
+        "description": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+        "summary": "What happened: Cloudflare Blog shared “Introducing Autonomous WAF: The attack is in the pattern”.\nIn simple words: AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
         "id": "cloudflare-blog-afd325df965dd1b7",
         "title": "How we built UDP flood protection for Cloudflare Realtime",
         "source": "Cloudflare Blog",
         "source_url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
         "canonical_url": "https://blog.cloudflare.com/dos-protection-stun-turn",
         "published_at": "2026-12-22T18:28:16+00:00",
-        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
         "category": "Software & Dev",
         "tags": [
           "infrastructure",
@@ -339,7 +481,7 @@
         "source_url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
         "canonical_url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
         "published_at": "2026-12-22T17:10:18+00:00",
-        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
         "category": "Software & Dev",
         "tags": [
           "infrastructure",
@@ -359,7 +501,7 @@
         "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
         "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
         "published_at": "2026-12-22T16:00:00+00:00",
-        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
         "category": "Software & Dev",
         "tags": [
           "GitHub",
@@ -379,7 +521,7 @@
         "source_url": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/",
         "canonical_url": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9",
         "published_at": "2026-12-21T18:05:00+00:00",
-        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
         "category": "Software & Dev",
         "tags": [
           ".NET"
@@ -387,7 +529,7 @@
         "description": "Scan QR codes, resize captured photos, and filter the live viewfinder with CameraView v9.0.0 for .NET MAUI. The post QR scanning, photo effects, and live filters in CameraView v9 appeared first on .NET Blog .",
         "summary": "What happened: Microsoft .NET Blog shared “QR scanning, photo effects, and live filters in CameraView v9”.\nIn simple words: Scan QR codes, resize captured photos, and filter the live viewfinder with CameraView v9.0.0 for .NET MAUI. The post QR scanning, photo effects, and live filters in CameraView v9 appeared first on .NET Blog .\nSimple example: this is a reference point; check it only if it touches your stack or work.",
         "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
-        "importance": "Medium",
+        "importance": "Low",
         "reading_time": "2 min read",
         "content_type": "article"
       },
@@ -398,7 +540,7 @@
         "source_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
         "canonical_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
         "published_at": "2026-12-21T17:30:16+00:00",
-        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
         "category": "Software & Dev",
         "tags": [
           "GitHub",
@@ -418,7 +560,7 @@
         "source_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
         "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
         "published_at": "2026-12-21T16:00:00+00:00",
-        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
         "category": "Software & Dev",
         "tags": [
           "GitHub"
@@ -458,7 +600,7 @@
         "source_url": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/",
         "canonical_url": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11",
         "published_at": "2026-12-17T18:05:00+00:00",
-        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
         "category": "Software & Dev",
         "tags": [
           ".NET"
@@ -477,7 +619,7 @@
         "source_url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
         "canonical_url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview",
         "published_at": "2026-12-15T18:05:00+00:00",
-        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
         "category": "Software & Dev",
         "tags": [
           ".NET"
@@ -496,7 +638,7 @@
         "source_url": "https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components",
         "canonical_url": "https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components",
         "published_at": "2025-12-11T00:00:00+00:00",
-        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
+        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
         "category": "Software & Dev",
         "tags": [
           "React",
