@@ -1,12 +1,53 @@
 {
-  "generated_at": "2026-12-23T19:39:26.304702+00:00",
+  "generated_at": "2026-12-24T19:36:46.458663+00:00",
   "highlights": [
+    "latent-space-3764371c78429ebd",
     "openai-news-d7ab761c058731c1",
-    "huggingface-blog-f3c4deba51489206",
     "cloudflare-blog-a6cd788b493192db"
   ],
   "categories": {
     "ai": [
+      {
+        "id": "latent-space-b76e53187c9b1289",
+        "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+        "source": "Latent Space",
+        "source_url": "https://latent.space/p/greptile/",
+        "canonical_url": "https://latent.space/p/greptile",
+        "published_at": "2026-12-24T19:22:22+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
+        "category": "AI News",
+        "tags": [
+          "AI engineering"
+        ],
+        "description": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
+        "summary": "What happened: Latent Space shared “The Death of Human Code Review? — Greptile CEO Daksh Gupta”.\nIn simple words: Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "Medium",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "latent-space-3764371c78429ebd",
+        "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+        "source": "Latent Space",
+        "source_url": "https://latent.space/p/ainews-agent-oversight/",
+        "canonical_url": "https://latent.space/p/ainews-agent-oversight",
+        "published_at": "2026-12-24T08:09:05+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
+        "category": "AI News",
+        "tags": [
+          "AI engineering",
+          "OpenAI",
+          "Anthropic",
+          "agents"
+        ],
+        "description": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+        "summary": "What happened: Latent Space shared “[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines”.\nIn simple words: December 23, 2026 — How three labs supervise the agents helping build their next models.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
       {
         "id": "latent-space-fe46cfa2806699b2",
         "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
@@ -14,7 +55,7 @@
         "source_url": "https://latent.space/p/openai-agentic-modes/",
         "canonical_url": "https://latent.space/p/openai-agentic-modes",
         "published_at": "2026-12-23T15:00:00+00:00",
-        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
         "category": "AI News",
         "tags": [
           "AI engineering",
@@ -54,7 +95,7 @@
         "source_url": "https://openai.com/index/animating-worlds",
         "canonical_url": "https://openai.com/index/animating-worlds",
         "published_at": "2026-12-23T00:00:00+00:00",
-        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
         "category": "AI News",
         "tags": [
           "OpenAI"
@@ -67,13 +108,33 @@
         "content_type": "article"
       },
       {
+        "id": "openai-news-5a8fef8191f34961",
+        "title": "A Sonnet for Another Machine",
+        "source": "OpenAI",
+        "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "canonical_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "published_at": "2026-12-23T00:00:00+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
+        "category": "AI News",
+        "tags": [
+          "OpenAI",
+          "agents"
+        ],
+        "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+        "summary": "What happened: OpenAI shared “A Sonnet for Another Machine”.\nIn simple words: OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
         "id": "openai-news-d7ab761c058731c1",
         "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
         "source": "OpenAI",
         "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
         "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
         "published_at": "2026-12-22T19:00:00+00:00",
-        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
         "category": "AI News",
         "tags": [
           "OpenAI"
@@ -193,7 +254,7 @@
         "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
         "canonical_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
         "published_at": "2026-12-21T18:12:39+00:00",
-        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
         "category": "AI News",
         "tags": [
           "open models"
@@ -212,7 +273,7 @@
         "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
         "canonical_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
         "published_at": "2026-12-21T17:08:49+00:00",
-        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
         "category": "AI News",
         "tags": [
           "open models",
@@ -251,7 +312,7 @@
         "source_url": "https://huggingface.co/blog/qwen4-harness-adapters",
         "canonical_url": "https://huggingface.co/blog/qwen4-harness-adapters",
         "published_at": "2026-12-18T00:00:00+00:00",
-        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
         "category": "AI News",
         "tags": [
           "open models",
@@ -433,13 +494,33 @@
     ],
     "dev": [
       {
+        "id": "cloudflare-blog-f295a59b2583a8ba",
+        "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+        "source": "Cloudflare Blog",
+        "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+        "canonical_url": "https://blog.cloudflare.com/tepd-disaggregation",
+        "published_at": "2026-12-23T20:11:04+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
+        "category": "Software & Dev",
+        "tags": [
+          "infrastructure",
+          "LLM"
+        ],
+        "description": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+        "summary": "What happened: Cloudflare Blog shared “Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation”.\nIn simple words: Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "Medium",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
         "id": "cloudflare-blog-a6cd788b493192db",
         "title": "Introducing Autonomous WAF: The attack is in the pattern",
         "source": "Cloudflare Blog",
         "source_url": "https://blog.cloudflare.com/autonomous-waf/",
         "canonical_url": "https://blog.cloudflare.com/autonomous-waf",
         "published_at": "2026-12-22T20:50:57+00:00",
-        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
         "category": "Software & Dev",
         "tags": [
           "infrastructure",
@@ -460,7 +541,7 @@
         "source_url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
         "canonical_url": "https://blog.cloudflare.com/dos-protection-stun-turn",
         "published_at": "2026-12-22T18:28:16+00:00",
-        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
         "category": "Software & Dev",
         "tags": [
           "infrastructure",
@@ -501,7 +582,7 @@
         "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
         "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
         "published_at": "2026-12-22T16:00:00+00:00",
-        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
         "category": "Software & Dev",
         "tags": [
           "GitHub",
@@ -521,7 +602,7 @@
         "source_url": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/",
         "canonical_url": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9",
         "published_at": "2026-12-21T18:05:00+00:00",
-        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
         "category": "Software & Dev",
         "tags": [
           ".NET"
@@ -540,7 +621,7 @@
         "source_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
         "canonical_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
         "published_at": "2026-12-21T17:30:16+00:00",
-        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
         "category": "Software & Dev",
         "tags": [
           "GitHub",
@@ -560,7 +641,7 @@
         "source_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
         "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
         "published_at": "2026-12-21T16:00:00+00:00",
-        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
         "category": "Software & Dev",
         "tags": [
           "GitHub"
@@ -600,7 +681,7 @@
         "source_url": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/",
         "canonical_url": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11",
         "published_at": "2026-12-17T18:05:00+00:00",
-        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
         "category": "Software & Dev",
         "tags": [
           ".NET"
@@ -619,7 +700,7 @@
         "source_url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
         "canonical_url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview",
         "published_at": "2026-12-15T18:05:00+00:00",
-        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
         "category": "Software & Dev",
         "tags": [
           ".NET"
@@ -638,7 +719,7 @@
         "source_url": "https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components",
         "canonical_url": "https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components",
         "published_at": "2025-12-11T00:00:00+00:00",
-        "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+        "fetched_at": "2026-12-24T19:36:46.458663+00:00",
         "category": "Software & Dev",
         "tags": [
           "React",

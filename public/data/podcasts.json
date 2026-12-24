@@ -1,6 +1,47 @@
 {
-  "generated_at": "2026-12-23T19:39:26.304702+00:00",
+  "generated_at": "2026-12-24T19:36:46.458663+00:00",
   "items": [
+    {
+      "id": "yt-openai-09659d21e676e9e9",
+      "title": "Get the most out of GPT-6.3 Astra",
+      "source": "OpenAI (YouTube)",
+      "source_url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+      "canonical_url": "https://youtube.com/watch?v=0R96QvzoPfI",
+      "published_at": "2026-12-24T17:00:02+00:00",
+      "fetched_at": "2026-12-24T19:36:46.458663+00:00",
+      "category": "AI Launches",
+      "tags": [
+        "launch",
+        "OpenAI"
+      ],
+      "description": "",
+      "summary": "What happened: OpenAI (YouTube) published “Get the most out of GPT-6.3 Astra”.\nIn simple words: the feed did not include enough detail for a reliable explanation.",
+      "simple_takeaway": "Why it matters: check the source only if the title is directly relevant to you.",
+      "importance": "High",
+      "reading_time": "2 min read",
+      "content_type": "youtube",
+      "host": "OpenAI (YouTube)"
+    },
+    {
+      "id": "yt-openai-269d770c4c67b636",
+      "title": "Holiday Fireplace with dots",
+      "source": "OpenAI (YouTube)",
+      "source_url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
+      "canonical_url": "https://youtube.com/watch?v=wEkJ3qe5adM",
+      "published_at": "2026-12-23T20:25:21+00:00",
+      "fetched_at": "2026-12-24T19:36:46.458663+00:00",
+      "category": "AI Launches",
+      "tags": [
+        "launch"
+      ],
+      "description": "",
+      "summary": "What happened: OpenAI (YouTube) published “Holiday Fireplace with dots”.\nIn simple words: the feed did not include enough detail for a reliable explanation.",
+      "simple_takeaway": "Why it matters: check the source only if the title is directly relevant to you.",
+      "importance": "Medium",
+      "reading_time": "2 min read",
+      "content_type": "youtube",
+      "host": "OpenAI (YouTube)"
+    },
     {
       "id": "yt-openai-0e0f4791346d3323",
       "title": "What did you ship in 2026 that you’re most proud of?",
@@ -8,7 +49,7 @@
       "source_url": "https://www.youtube.com/shorts/HW7Z91FmVYU",
       "canonical_url": "https://youtube.com/shorts/HW7Z91FmVYU",
       "published_at": "2026-12-23T19:01:17+00:00",
-      "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+      "fetched_at": "2026-12-24T19:36:46.458663+00:00",
       "category": "AI Launches",
       "tags": [
         "launch"
@@ -28,7 +69,7 @@
       "source_url": "https://www.youtube.com/watch?v=wkpGBgaOCo8",
       "canonical_url": "https://youtube.com/watch?v=wkpGBgaOCo8",
       "published_at": "2026-12-23T13:45:33+00:00",
-      "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+      "fetched_at": "2026-12-24T19:36:46.458663+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET"
@@ -130,7 +171,7 @@
       "source_url": "https://www.youtube.com/watch?v=BjDHXmC8mWY",
       "canonical_url": "https://youtube.com/watch?v=BjDHXmC8mWY",
       "published_at": "2026-12-22T15:00:06+00:00",
-      "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+      "fetched_at": "2026-12-24T19:36:46.458663+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET",
@@ -151,7 +192,7 @@
       "source_url": "https://www.youtube.com/watch?v=UOWeBlRaCwI",
       "canonical_url": "https://youtube.com/watch?v=UOWeBlRaCwI",
       "published_at": "2026-12-21T15:00:16+00:00",
-      "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+      "fetched_at": "2026-12-24T19:36:46.458663+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET"
@@ -171,7 +212,7 @@
       "source_url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
       "canonical_url": "https://lexfridman.com/boris-cherny-katelyn-lesse",
       "published_at": "2026-12-20T22:41:25+00:00",
-      "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+      "fetched_at": "2026-12-24T19:36:46.458663+00:00",
       "category": "Podcasts",
       "tags": [
         "interviews",
@@ -212,7 +253,7 @@
       "source_url": "https://changelog.com/podcast/696",
       "canonical_url": "https://changelog.com/podcast/696",
       "published_at": "2026-12-17T20:00:00+00:00",
-      "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+      "fetched_at": "2026-12-24T19:36:46.458663+00:00",
       "category": "Podcasts",
       "tags": [
         "open source",
@@ -233,7 +274,7 @@
       "source_url": "https://changelog.com/podcast/695",
       "canonical_url": "https://changelog.com/podcast/695",
       "published_at": "2026-12-15T21:00:00+00:00",
-      "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+      "fetched_at": "2026-12-24T19:36:46.458663+00:00",
       "category": "Podcasts",
       "tags": [
         "open source",
@@ -253,7 +294,7 @@
       "source_url": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
       "canonical_url": "https://lexfridman.com/daniel-kokotajlo",
       "published_at": "2026-12-01T22:43:29+00:00",
-      "fetched_at": "2026-12-23T19:39:26.304702+00:00",
+      "fetched_at": "2026-12-24T19:36:46.458663+00:00",
       "category": "Podcasts",
       "tags": [
         "interviews",
@@ -426,24 +467,6 @@
         "GPT-4o",
         "multimodal",
         "launch"
-      ],
-      "content_type": "podcast"
-    },
-    {
-      "id": "pod-lex-altman-sam",
-      "title": "Sam Altman: OpenAI, GPT-5, Sora, Board Saga, Elon Musk, Ilya, Power & AGI",
-      "host": "Lex Fridman",
-      "publisher": "Lex Fridman Podcast",
-      "duration": "118 min",
-      "published_at": "2024-03-18T00:00:00Z",
-      "summary": "A long-form conversation with OpenAI's CEO covering product direction, leadership, and the realities of building frontier AI. Worth it when you want context behind the headlines, not just release notes.",
-      "source_url": "https://www.youtube.com/watch?v=jvqFAi7vkBc",
-      "category": "Podcasts",
-      "tags": [
-        "OpenAI",
-        "leadership",
-        "AI industry",
-        "interview"
       ],
       "content_type": "podcast"
     }
