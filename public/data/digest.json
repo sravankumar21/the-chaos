@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:15:11.883420+00:00",
+  "generated_at": "2026-12-27T18:31:44.121326+00:00",
   "highlights": [
     "latent-space-3764371c78429ebd",
     "openai-news-d7ab761c058731c1",
@@ -8,13 +8,53 @@
   "categories": {
     "ai": [
       {
+        "id": "deepmind-blog-14f3bdd1ef5e5996",
+        "title": "Dedicated cryptanalysis safeguards for Gemini",
+        "source": "Google DeepMind",
+        "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "canonical_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+        "published_at": "2026-12-27T14:50:31+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
+        "category": "AI News",
+        "tags": [
+          "DeepMind",
+          "Google"
+        ],
+        "description": "",
+        "summary": "What happened: Google DeepMind published “Dedicated cryptanalysis safeguards for Gemini”.\nIn simple words: the feed did not include enough detail for a reliable explanation.",
+        "simple_takeaway": "Why it matters: check the source only if the title is directly relevant to you.",
+        "importance": "Medium",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "latent-space-dbee8aaf4d6ebbf7",
+        "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+        "source": "Latent Space",
+        "source_url": "https://latent.space/p/goodfire-2/",
+        "canonical_url": "https://latent.space/p/goodfire-2",
+        "published_at": "2026-12-26T23:44:20+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
+        "category": "AI News",
+        "tags": [
+          "AI engineering",
+          "agents"
+        ],
+        "description": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+        "summary": "What happened: Latent Space shared “Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO”.\nIn simple words: Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...\nSimple example: this is a reference point; check it only if it touches your stack or work.",
+        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
         "id": "latent-space-b76e53187c9b1289",
         "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
         "source": "Latent Space",
         "source_url": "https://latent.space/p/greptile/",
         "canonical_url": "https://latent.space/p/greptile",
         "published_at": "2026-12-24T19:22:22+00:00",
-        "fetched_at": "2026-12-26T18:15:11.883420+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "AI News",
         "tags": [
           "AI engineering"
@@ -33,7 +73,7 @@
         "source_url": "https://latent.space/p/ainews-agent-oversight/",
         "canonical_url": "https://latent.space/p/ainews-agent-oversight",
         "published_at": "2026-12-24T08:09:05+00:00",
-        "fetched_at": "2026-12-26T18:15:11.883420+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "AI News",
         "tags": [
           "AI engineering",
@@ -95,7 +135,7 @@
         "source_url": "https://openai.com/index/animating-worlds",
         "canonical_url": "https://openai.com/index/animating-worlds",
         "published_at": "2026-12-23T00:00:00+00:00",
-        "fetched_at": "2026-12-26T18:15:11.883420+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "AI News",
         "tags": [
           "OpenAI"
@@ -114,7 +154,7 @@
         "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
         "canonical_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
         "published_at": "2026-12-23T00:00:00+00:00",
-        "fetched_at": "2026-12-26T18:15:11.883420+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "AI News",
         "tags": [
           "OpenAI",
@@ -134,7 +174,7 @@
         "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
         "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
         "published_at": "2026-12-22T19:00:00+00:00",
-        "fetched_at": "2026-12-26T18:15:11.883420+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "AI News",
         "tags": [
           "OpenAI"
@@ -153,7 +193,7 @@
         "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
         "canonical_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
         "published_at": "2026-12-22T14:02:46+00:00",
-        "fetched_at": "2026-12-25T19:23:44.157892+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "AI News",
         "tags": [
           "DeepMind",
@@ -254,7 +294,7 @@
         "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
         "canonical_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
         "published_at": "2026-12-21T18:12:39+00:00",
-        "fetched_at": "2026-12-26T18:15:11.883420+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "AI News",
         "tags": [
           "open models"
@@ -273,7 +313,7 @@
         "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
         "canonical_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
         "published_at": "2026-12-21T17:08:49+00:00",
-        "fetched_at": "2026-12-26T18:15:11.883420+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "AI News",
         "tags": [
           "open models",
@@ -312,7 +352,7 @@
         "source_url": "https://huggingface.co/blog/qwen4-harness-adapters",
         "canonical_url": "https://huggingface.co/blog/qwen4-harness-adapters",
         "published_at": "2026-12-18T00:00:00+00:00",
-        "fetched_at": "2026-12-26T18:15:11.883420+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "AI News",
         "tags": [
           "open models",
@@ -448,48 +488,6 @@
         "importance": "Medium",
         "reading_time": "5 min read",
         "content_type": "article"
-      },
-      {
-        "id": "ai-2024-meta-llama3",
-        "title": "Introducing Meta Llama 3: The most capable openly available LLM to date",
-        "source": "Meta AI",
-        "source_url": "https://ai.meta.com/blog/meta-llama-3/",
-        "published_at": "2024-04-18T00:00:00Z",
-        "fetched_at": null,
-        "category": "AI News",
-        "tags": [
-          "Meta",
-          "Llama",
-          "open models",
-          "LLM"
-        ],
-        "description": "Meta released Llama 3 models and described their training and availability.",
-        "summary": "What happened: Meta announced Llama 3 as a new generation of openly available language models, with details on model sizes, training data improvements, and safety work.\nIn simple words: The release made strong open models easier for developers and researchers to build on.\nSimple example: use this as context, not as something you must act on today.",
-        "simple_takeaway": "Why it matters: Open models keep getting better, giving developers more options when they need control, cost predictability, or self-hosting.",
-        "importance": "High",
-        "reading_time": "4 min read",
-        "content_type": "article"
-      },
-      {
-        "id": "ai-2024-rag-practices",
-        "title": "What is retrieval-augmented generation (RAG)?",
-        "source": "GitHub Blog",
-        "source_url": "https://github.blog/ai-and-ml/generative-ai/what-is-retrieval-augmented-generation-and-what-does-it-do-for-generative-ai/",
-        "published_at": "2024-04-04T00:00:00Z",
-        "fetched_at": null,
-        "category": "AI News",
-        "tags": [
-          "RAG",
-          "LLM",
-          "architecture",
-          "practical AI"
-        ],
-        "description": "A practical explanation of retrieval-augmented generation and why teams use it.",
-        "summary": "What happened: GitHub explains RAG as a way to ground model answers with relevant external information retrieved at query time.\nIn simple words: The article covers why this can improve accuracy and make AI systems more useful for real organizational knowledge.\nSimple example: use this as context, not as something you must act on today.",
-        "simple_takeaway": "Why it matters: If an AI feature needs to answer from your own data, RAG is one of the most practical patterns to understand.",
-        "importance": "Medium",
-        "reading_time": "6 min read",
-        "content_type": "article"
       }
     ],
     "dev": [
@@ -500,7 +498,7 @@
         "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
         "canonical_url": "https://blog.cloudflare.com/tepd-disaggregation",
         "published_at": "2026-12-23T20:11:04+00:00",
-        "fetched_at": "2026-12-26T18:15:11.883420+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "Software & Dev",
         "tags": [
           "infrastructure",
@@ -520,7 +518,7 @@
         "source_url": "https://blog.cloudflare.com/autonomous-waf/",
         "canonical_url": "https://blog.cloudflare.com/autonomous-waf",
         "published_at": "2026-12-22T20:50:57+00:00",
-        "fetched_at": "2026-12-26T18:15:11.883420+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "Software & Dev",
         "tags": [
           "infrastructure",
@@ -541,7 +539,7 @@
         "source_url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
         "canonical_url": "https://blog.cloudflare.com/dos-protection-stun-turn",
         "published_at": "2026-12-22T18:28:16+00:00",
-        "fetched_at": "2026-12-26T18:15:11.883420+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "Software & Dev",
         "tags": [
           "infrastructure",
@@ -582,7 +580,7 @@
         "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
         "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
         "published_at": "2026-12-22T16:00:00+00:00",
-        "fetched_at": "2026-12-26T18:15:11.883420+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "Software & Dev",
         "tags": [
           "GitHub",
@@ -602,7 +600,7 @@
         "source_url": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/",
         "canonical_url": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9",
         "published_at": "2026-12-21T18:05:00+00:00",
-        "fetched_at": "2026-12-26T18:15:11.883420+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "Software & Dev",
         "tags": [
           ".NET"
@@ -621,7 +619,7 @@
         "source_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
         "canonical_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
         "published_at": "2026-12-21T17:30:16+00:00",
-        "fetched_at": "2026-12-26T18:15:11.883420+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "Software & Dev",
         "tags": [
           "GitHub",
@@ -641,7 +639,7 @@
         "source_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
         "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
         "published_at": "2026-12-21T16:00:00+00:00",
-        "fetched_at": "2026-12-26T18:15:11.883420+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "Software & Dev",
         "tags": [
           "GitHub"
@@ -681,7 +679,7 @@
         "source_url": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/",
         "canonical_url": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11",
         "published_at": "2026-12-17T18:05:00+00:00",
-        "fetched_at": "2026-12-26T18:15:11.883420+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "Software & Dev",
         "tags": [
           ".NET"
@@ -700,7 +698,7 @@
         "source_url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
         "canonical_url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview",
         "published_at": "2026-12-15T18:05:00+00:00",
-        "fetched_at": "2026-12-26T18:15:11.883420+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "Software & Dev",
         "tags": [
           ".NET"
@@ -719,7 +717,7 @@
         "source_url": "https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components",
         "canonical_url": "https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components",
         "published_at": "2025-12-11T00:00:00+00:00",
-        "fetched_at": "2026-12-26T18:15:11.883420+00:00",
+        "fetched_at": "2026-12-27T18:31:44.121326+00:00",
         "category": "Software & Dev",
         "tags": [
           "React",
