@@ -1,19 +1,27 @@
 {
-  "generated_at": "2026-12-27T18:31:44.121326+00:00",
-  "last_successful_update": "2026-12-27T18:31:44.121326+00:00",
-  "last_attempted_update": "2026-12-27T18:31:44.121326+00:00",
+  "generated_at": "2026-12-28T07:38:36.675367+00:00",
+  "last_successful_update": "2026-12-28T07:38:36.675367+00:00",
+  "last_attempted_update": "2026-12-28T07:38:36.675367+00:00",
   "status": "live",
   "feed_stats": {
     "total_feeds": 12,
-    "successful_feeds": 12,
-    "failed_feeds": 0,
-    "total_entries": 31
+    "successful_feeds": 11,
+    "failed_feeds": 1,
+    "total_entries": 27
   },
-  "failed_feeds": [],
-  "failed_feed_urls": [],
+  "failed_feeds": [
+    {
+      "source": ".NET (YouTube)",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvtT19MZW8dq5Wwfu6B0oxw",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ],
+  "failed_feed_urls": [
+    "https://www.youtube.com/feeds/videos.xml?channel_id=UCvtT19MZW8dq5Wwfu6B0oxw"
+  ],
   "notes": {
     "summarization": "gemini",
-    "gemini_budget_per_group": 3,
+    "gemini_budget": 5,
     "timezone": "Asia/Kolkata (IST) for UI display; stored timestamps are UTC ISO 8601"
   }
 }
