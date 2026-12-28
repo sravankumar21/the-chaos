@@ -422,6 +422,11 @@ def gemini_summary(item: dict, api_key: str) -> tuple[str, str] | None:
             lines = [ln.strip() for ln in text.splitlines() if ln.strip().startswith("Why it matters:")]
             takeaway = lines[0] if lines else ""
         if summary and takeaway and "What happened:" in summary:
+            # Ensure the card renders four clear, separate labelled lines.
+            for label in ("In simple words:", "Simple example:", "Why it matters:"):
+                summary = summary.replace(f" {label}", f"\n{label}")
+            if not takeaway.lower().startswith("why it matters"):
+                takeaway = f"Why it matters: {takeaway}"
             return summary, takeaway
     except urllib.error.HTTPError as exc:
         # Free-tier quota is limited. Stop making calls for this run rather
@@ -512,7 +517,7 @@ def build_highlights(ai_items: list[dict], dev_items: list[dict]) -> list[str]:
             return 999
 
     # Highlights are always today's / last-3-days items, newest first.
-    pool = [i for i in (ai_items + dev_items) if age_days(i) <= 3]
+    pool = [i for i in (ai_items + dev_items) if age_days(i) <= 4]
     pool.sort(key=lambda i: i.get("published_at") or "", reverse=True)
     out = []
     seen = set()
