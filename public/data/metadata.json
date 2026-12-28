@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-28T07:38:36.675367+00:00",
-  "last_successful_update": "2026-12-28T07:38:36.675367+00:00",
-  "last_attempted_update": "2026-12-28T07:38:36.675367+00:00",
+  "generated_at": "2026-12-28T07:39:47.855949+00:00",
+  "last_successful_update": "2026-12-28T07:39:47.855949+00:00",
+  "last_attempted_update": "2026-12-28T07:39:47.855949+00:00",
   "status": "live",
   "feed_stats": {
     "total_feeds": 12,
     "successful_feeds": 11,
     "failed_feeds": 1,
-    "total_entries": 27
+    "total_entries": 28
   },
   "failed_feeds": [
     {
-      "source": ".NET (YouTube)",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvtT19MZW8dq5Wwfu6B0oxw",
-      "error": "HTTP Error 503: Service Unavailable"
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "error": "not well-formed (invalid token): line 1, column 0"
     }
   ],
   "failed_feed_urls": [
-    "https://www.youtube.com/feeds/videos.xml?channel_id=UCvtT19MZW8dq5Wwfu6B0oxw"
+    "https://deepmind.google/blog/rss.xml"
   ],
   "notes": {
     "summarization": "gemini",
