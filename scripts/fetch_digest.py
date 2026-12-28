@@ -376,6 +376,9 @@ def fallback_summary(title: str, description: str, source: str, category: str = 
     return summary, "Why it matters: open the source only if the title is directly relevant to you."
 
 
+GEMINI_DISABLED = False
+
+
 def gemini_summary(item: dict, api_key: str) -> tuple[str, str] | None:
     global GEMINI_DISABLED
     if not api_key or GEMINI_DISABLED:
