@@ -8,7 +8,7 @@ A free, private, daily dashboard for AI news, software engineering, technology t
 
 ## What you get
 
-- **The Chaos** — daily digest split into **AI News** and **Software & Dev**, with highlights, importance, plain-English explainers, simple examples, why-it-matters notes, reading time, and direct source links.
+- **The Chaos** — daily digest split into **AI News** and **Software & Dev**, with fresh highlights, plain-English explainers (what happened, in simple words, simple example, why it matters), and direct source links for deeper reading only.
 - **Podcasts & Launches** — curated model launches, keynotes, interviews, and podcast episodes from public feeds.
 - **Life & Case Studies** — short, balanced stories about relationships, boundaries, decisions, communication, and emotional maturity.
 - **My Knowledge Vault** — bookmarks from every tab, stored only as small metadata in your browser.
@@ -203,7 +203,7 @@ permissions:
 3. Push to `main`. The `Deploy to GitHub Pages` workflow builds and deploys automatically.
 4. You can also run it manually with **Actions → Deploy to GitHub Pages → Run workflow**.
 
-Digest commits to `main` trigger a frontend deployment, so the UI picks up fresh JSON automatically.
+Because GitHub Actions bot commits do not trigger other workflows on `push`, the Pages workflow also runs on a schedule at **13:50 UTC (7:20 PM IST)**, 20 minutes after the daily digest. This keeps the website in sync with the latest JSON without needing a personal access token.
 
 ---
 
@@ -215,7 +215,7 @@ Digest commits to `main` trigger a frontend deployment, so the UI picks up fresh
 4. Check `public/data/metadata.json` for `last_successful_update`, `last_attempted_update`, and feed counts.
 5. Check the deployed app after the Pages workflow completes.
 
-The scheduled run is `cron: '30 13 * * *'` — 13:30 UTC = **7:00 PM IST**.
+The scheduled run is `cron: '30 13 * * *'` — 13:30 UTC = **7:00 PM IST**. The Pages deployment follows at 13:50 UTC = 7:20 PM IST.
 
 ---
 

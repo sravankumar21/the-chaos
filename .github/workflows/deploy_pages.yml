@@ -3,6 +3,10 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  # GitHub Actions bot commits do not trigger other workflows on push.
+  # Deploy 20 minutes after the scheduled digest so the site always shows fresh JSON.
+  schedule:
+    - cron: '50 13 * * *'
   workflow_dispatch:
 
 permissions:

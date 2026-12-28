@@ -324,30 +324,56 @@ def extract_tags(title: str, description: str, feed_tags: list[str]) -> list[str
     return tags[:8]
 
 
-def fallback_summary(title: str, description: str, source: str) -> tuple[str, str]:
+def simple_guidance(title: str, description: str, category: str) -> tuple[str, str]:
+    """Honest, practical guidance based only on topic keywords — no invented facts."""
+    text = f"{title} {description} {category}".lower()
+    if any(k in text for k in ["security", "vulnerab", "attack", "waf", "firewall", "cryptanalysis", "cyber"]):
+        return (
+            "Simple example: if you run a web service, think about whether your own logs or traffic would show the same kind of pattern.",
+            "Why it matters: small security changes can prevent expensive problems later.",
+        )
+    if any(k in text for k in ["release", "announc", "introduc", "launch", "v9", "version", "update"]):
+        return (
+            "Simple example: compare the change with the version you use today and note anything that affects your setup.",
+            "Why it matters: knowing what changed helps you plan upgrades calmly.",
+        )
+    if any(k in text for k in ["agent", "tool", "model", "llm", "claude", "openai", "gemini", "gpt"]):
+        return (
+            "Simple example: try one small, low-risk task with the tool and check where it helps or still needs human review.",
+            "Why it matters: it helps you decide whether this is useful for your work, not just headline news.",
+        )
+    if any(k in text for k in ["react", ".net", "c#", "typescript", "frontend", "backend", "database"]):
+        return (
+            "Simple example: link the idea to one feature or bug in your current project and see if it simplifies the work.",
+            "Why it matters: small developer improvements add up over time.",
+        )
+    return (
+        "Simple example: keep this as background context and revisit it only when a related task appears in your work.",
+        "Why it matters: it is useful to know the trend without reacting to every headline.",
+    )
+
+
+def fallback_summary(title: str, description: str, source: str, category: str = "") -> tuple[str, str]:
     desc = clean_text(description)
-    if len(desc) > 700:
-        desc = desc[:700].rsplit(" ", 1)[0] + "."
+    desc = re.sub(r"\s*The post .* appeared first on .*\.?$", "", desc, flags=re.I)
+    desc = re.sub(r"\s*Read more\s*$", "", desc, flags=re.I).strip()
+    example, why = simple_guidance(title, desc, category)
     if desc:
-        plain = desc if len(desc) <= 520 else desc[:520].rsplit(" ", 1)[0] + "."
-        if not plain.endswith((".", "!", "?")):
+        sentences = re.split(r"(?<=[.!?])\s+", desc)
+        plain = " ".join(sentences[:2])[:420].strip()
+        if plain and not plain.endswith((".", "!", "?")):
             plain += "."
         summary = (
-            f"What happened: {source} shared “{clean_text(title)}”.\n"
-            f"In simple words: {plain}\n"
-            "Simple example: this is a reference point; check it only if it touches your stack or work."
+            f"What happened: {plain}\n"
+            f"In simple words: {source} posted this update. Read the short note above; it contains the main point from the source.\n"
+            f"{example}"
         )
-        takeaway = "Why it matters: useful only if it affects your tools, decisions, or learning goals."
-        return summary, takeaway
+        return summary, why
     summary = (
-        f"What happened: {source} published “{clean_text(title)}”.\n"
-        "In simple words: the feed did not include enough detail for a reliable explanation."
+        "What happened: the feed shared only a title, with no short description.\n"
+        "In simple words: there is not enough text here to explain it simply without opening the source."
     )
-    takeaway = "Why it matters: check the source only if the title is directly relevant to you."
-    return summary, takeaway
-
-
-GEMINI_DISABLED = False
+    return summary, "Why it matters: open the source only if the title is directly relevant to you."
 
 
 def gemini_summary(item: dict, api_key: str) -> tuple[str, str] | None:
@@ -358,12 +384,16 @@ def gemini_summary(item: dict, api_key: str) -> tuple[str, str] | None:
         "contents": [{
             "parts": [{
                 "text": (
-                    "Using ONLY the supplied information, explain the item so a developer does not need to open the source. "
-                    "Write in calm, plain English with exactly four short labelled lines:\n"
-                    "What happened: ...\nIn simple words: ...\nSimple example: ...\nWhy it matters: ...\n"
-                    "Total 80-120 words. Do not dramatize. Do not invent facts. Do not use markdown. "
-                    "Put those four lines in the summary field and put only the 'Why it matters' line in simple_takeaway.\n\n"
-                    f"Title: {item['title']}\nSource: {item['source']}\nDescription: {item.get('description','')}\nTags: {', '.join(item.get('tags', []))}"
+                    "Using ONLY the supplied information, explain this to a busy developer in very simple English. "
+                    "No hype, no jargon, no long words. If a technical word is needed, explain it in a few simple words. "
+                    "Write four short labelled lines:\n"
+                    "What happened: one short sentence.\n"
+                    "In simple words: one or two short sentences explaining the idea.\n"
+                    "Simple example: one short, realistic example of where this could show up in daily work, using only what is supported by the text.\n"
+                    "Why it matters: one short sentence for a developer.\n"
+                    "Keep the whole answer under 100 words. Do not invent facts. Do not use markdown. "
+                    "Return JSON with keys summary (all four labelled lines separated by \\n) and simple_takeaway (only the 'Why it matters' line).\n\n"
+                    f"Title: {item['title']}\nSource: {item['source']}\nDescription: {item.get('description','')[:1200]}\nTags: {', '.join(item.get('tags', []))}"
                 )
             }]
         }],
@@ -376,10 +406,19 @@ def gemini_summary(item: dict, api_key: str) -> tuple[str, str] | None:
             data = json.load(resp)
         text = data["candidates"][0]["content"]["parts"][0]["text"]
         text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
-        obj = json.loads(text)
-        summary = clean_text(obj.get("summary"))
-        takeaway = clean_text(obj.get("simple_takeaway"))
-        if summary and takeaway:
+        summary, takeaway = "", ""
+        try:
+            obj = json.loads(text)
+            if isinstance(obj, dict):
+                summary = clean_text(obj.get("summary"))
+                takeaway = clean_text(obj.get("simple_takeaway"))
+        except Exception:
+            pass
+        if not summary and "What happened:" in text:
+            summary = clean_text(text)
+            lines = [ln.strip() for ln in text.splitlines() if ln.strip().startswith("Why it matters:")]
+            takeaway = lines[0] if lines else ""
+        if summary and takeaway and "What happened:" in summary:
             return summary, takeaway
     except urllib.error.HTTPError as exc:
         # Free-tier quota is limited. Stop making calls for this run rather
@@ -422,7 +461,7 @@ def normalize_entry(raw: dict, feed: dict, fetched_at: str, gemini_key: str) -> 
         "content_type": "youtube" if feed["kind"] == "youtube" else "podcast" if feed["kind"] == "podcast" else "article",
         "_score": score,
     }
-    entry["summary"], entry["simple_takeaway"] = fallback_summary(title, description, feed["source"])
+    entry["summary"], entry["simple_takeaway"] = fallback_summary(title, description, feed["source"], feed["category"])
     if feed["kind"] in {"youtube", "podcast"}:
         minutes = parse_duration(raw.get("duration"))
         if minutes:
@@ -462,38 +501,45 @@ def write_json(path: Path, data) -> None:
 
 
 def build_highlights(ai_items: list[dict], dev_items: list[dict]) -> list[str]:
-    pool = sorted(ai_items + dev_items, key=lambda i: (i.get("_score", 0), i.get("published_at") or ""), reverse=True)
+    def age_days(item):
+        try:
+            pub = datetime.fromisoformat(item.get("published_at") or "")
+            return max(0, (datetime.now(timezone.utc) - pub).days)
+        except Exception:
+            return 999
+
+    # Highlights are always today's / last-3-days items, newest first.
+    pool = [i for i in (ai_items + dev_items) if age_days(i) <= 3]
+    pool.sort(key=lambda i: i.get("published_at") or "", reverse=True)
     out = []
-    seen_categories = set()
+    seen = set()
     for item in pool:
-        if item["category"] in seen_categories and len(out) >= 2:
+        cat = item["category"]
+        if cat in seen and len(out) >= 2:
             continue
         out.append(item["id"])
-        seen_categories.add(item["category"])
-        if len(out) >= 5:
+        seen.add(cat)
+        if len(out) >= 3:
             break
     return out
 
 
-def summarize_selected(items: list[dict], api_key: str, limit: int, label: str) -> int:
-    """Summarize only a small number of important new items per content group."""
-    if not api_key or limit <= 0 or GEMINI_DISABLED:
+def summarize_priority(items: list[dict], highlight_ids: list[str], api_key: str, max_calls: int) -> int:
+    """Spend the small Gemini budget on today's highlights first."""
+    if not api_key or max_calls <= 0 or GEMINI_DISABLED:
         return 0
-    candidates = [
-        i for i in items
-        if i.get("_score", 0) >= 10 and i.get("description")
-    ]
-    candidates.sort(key=lambda i: i.get("_score", 0), reverse=True)
+    by_id = {i["id"]: i for i in items}
+    ordered = [by_id[hid] for hid in highlight_ids if hid in by_id]
     done = 0
-    for item in candidates[:limit]:
-        if GEMINI_DISABLED:
+    for item in ordered:
+        if done >= max_calls or GEMINI_DISABLED:
             break
         generated = gemini_summary(item, api_key)
         if generated:
             item["summary"], item["simple_takeaway"] = generated
             done += 1
     if done:
-        print(f"  Gemini summarized {done} {label} item(s).")
+        print(f"  Gemini explained {done} highlight item(s).")
     return done
 
 
@@ -501,7 +547,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Fetch and normalize The Chaos daily digest.")
     parser.add_argument("--max-per-feed", type=int, default=3, help="Maximum entries kept per feed")
     parser.add_argument("--recent-days", type=int, default=10, help="Skip entries older than this unless high signal")
-    parser.add_argument("--gemini-per-group", type=int, default=3, help="Max Gemini summaries per group (AI, dev, podcasts)")
+    parser.add_argument("--gemini-max", type=int, default=5, help="Max Gemini summaries per run (highlights first)")
     args = parser.parse_args()
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
@@ -557,16 +603,27 @@ def main() -> int:
     def merge(old, new):
         merged = dedupe(new + old)
         merged.sort(key=lambda i: (i.get("published_at") or ""), reverse=True)
+        if successful > 0:
+            keep_cutoff = datetime.now(timezone.utc) - timedelta(days=args.recent_days + 7)
+            fresh = []
+            for i in merged:
+                try:
+                    pub = datetime.fromisoformat(i.get("published_at") or "")
+                except Exception:
+                    pub = None
+                if pub and pub >= keep_cutoff:
+                    fresh.append(i)
+            if fresh:
+                merged = fresh
         return merged[:24]
 
     ai_items = merge(existing_ai, new_ai)
     dev_items = merge(existing_dev, new_dev)
     podcast_items = merge(existing_podcasts, new_podcasts)
 
-    # Keep Gemini usage small: at most N important items in each tab per run.
-    summarize_selected(ai_items, gemini_key, args.gemini_per_group, "AI")
-    summarize_selected(dev_items, gemini_key, args.gemini_per_group, "dev")
-    summarize_selected(podcast_items, gemini_key, args.gemini_per_group, "podcast")
+    # Keep Gemini usage small and spend it on today's highlights first.
+    highlights = build_highlights(ai_items, dev_items)
+    summarize_priority(ai_items + dev_items, highlights, gemini_key, args.gemini_max)
 
     # Strip internal scores from persisted data.
     def public_item(item):
@@ -575,8 +632,6 @@ def main() -> int:
     ai_public = [public_item(i) for i in ai_items]
     dev_public = [public_item(i) for i in dev_items]
     podcast_public = [public_item(i) for i in podcast_items]
-
-    highlights = build_highlights(ai_items, dev_items)
 
     digest_out = {
         "generated_at": now,
@@ -603,7 +658,7 @@ def main() -> int:
         "failed_feed_urls": [f["url"] for f in failed],
         "notes": {
             "summarization": ("gemini" if gemini_key else "deterministic-fallback"),
-            "gemini_budget_per_group": args.gemini_per_group,
+            "gemini_budget": args.gemini_max,
             "timezone": "Asia/Kolkata (IST) for UI display; stored timestamps are UTC ISO 8601",
         },
     }

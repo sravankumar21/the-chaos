@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  actions: write
 
 concurrency:
   group: daily-digest
@@ -42,19 +41,26 @@ jobs:
           m = json.load(open('public/data/metadata.json'))
           items = {i['id']: i for c in d.get('categories', {}).values() for i in c}
           highlights = [items[i] for i in d.get('highlights', []) if i in items][:3]
-          lines = [f"**The Chaos — Daily Digest**", ""]
+          lines = ["The Chaos — Daily Digest", ""]
           if highlights:
-              lines.append("Today's highlights:")
+              lines.append("Today's simple explainers:")
               for i in highlights:
-                  lines.append(f"- [{i['title']}]({i['source_url']}) — {i['simple_takeaway']}")
+                  lines.append("")
+                  lines.append(i["title"])
+                  expl = (i.get("summary") or "").strip()
+                  if expl:
+                      lines.append(expl)
+                  if i.get("simple_takeaway"):
+                      lines.append(i["simple_takeaway"])
+                  lines.append(f"Source (only if you want more): {i['source_url']}")
           else:
-              lines.append("No highlights available in this run.")
+              lines.append("No fresh highlights in this run.")
           lines += [
               "",
-              f"New/kept articles: {len(d.get('categories', {}).get('ai', [])) + len(d.get('categories', {}).get('dev', []))}",
+              f"Articles kept: {len(d.get('categories', {}).get('ai', [])) + len(d.get('categories', {}).get('dev', []))}",
               f"Feeds OK: {m['feed_stats']['successful_feeds']}/{m['feed_stats']['total_feeds']}",
               "",
-              f"Open The Chaos: https://sravankumar21.github.io/the-chaos/",
+              "Open The Chaos: https://sravankumar21.github.io/the-chaos/",
           ]
           text = "\n".join(lines)
           # GitHub Actions outputs need escaped newlines.
@@ -97,7 +103,6 @@ jobs:
           payload = json.dumps({
               'chat_id': chat,
               'text': message,
-              'parse_mode': 'Markdown',
               'disable_web_page_preview': True,
           }).encode()
           req = urllib.request.Request(url, data=payload, headers={'Content-Type': 'application/json'})
@@ -108,8 +113,3 @@ jobs:
           except Exception as exc:
               print(f'Telegram notification failed (optional): {exc}')
           PY
-
-  # GitHub Actions bot commits do not start new workflows via push.
-  # A separate PAT with Actions write access is optional here because the
-  # normal human pushes and the scheduled 7 PM IST run are enough; the digest
-  # commit remains on main and the next Pages deployment picks it up.
