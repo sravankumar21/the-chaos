@@ -1,11 +1,31 @@
 {
-  "generated_at": "2026-12-28T23:27:44.070361+00:00",
+  "generated_at": "2026-12-29T20:54:05.682824+00:00",
   "highlights": [
-    "github-blog-55d4c244c7b15107",
-    "latent-space-8fd7d529d8fbd4e8"
+    "github-blog-333175fc5e881c61",
+    "latent-space-07fd9c40493dd366"
   ],
   "categories": {
     "ai": [
+      {
+        "id": "latent-space-07fd9c40493dd366",
+        "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+        "source": "Latent Space",
+        "source_url": "https://latent.space/p/ainews-declaude/",
+        "canonical_url": "https://latent.space/p/ainews-declaude",
+        "published_at": "2026-12-29T06:27:20+00:00",
+        "fetched_at": "2026-12-29T20:54:05.682824+00:00",
+        "category": "AI News",
+        "tags": [
+          "AI engineering",
+          "Anthropic"
+        ],
+        "description": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+        "summary": "What happened: Developer anger at Anthropic hit a new low while its value passed two trillion dollars.\nIn simple words: Developers are upset with an AI company named Anthropic even as the company makes huge money.\nSimple example: A developer uninstalls the Claude Desktop app from their computer.\nWhy it matters: It shows a big gap between what developers feel and a company's financial success.",
+        "simple_takeaway": "Why it matters: It shows a big gap between what developers feel and a company's financial success.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
       {
         "id": "latent-space-8fd7d529d8fbd4e8",
         "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
@@ -13,7 +33,7 @@
         "source_url": "https://latent.space/p/ai-media-2026/",
         "canonical_url": "https://latent.space/p/ai-media-2026",
         "published_at": "2026-12-28T15:00:00+00:00",
-        "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+        "fetched_at": "2026-12-29T20:54:05.682824+00:00",
         "category": "AI News",
         "tags": [
           "AI engineering"
@@ -52,7 +72,7 @@
         "source_url": "https://latent.space/p/goodfire-2/",
         "canonical_url": "https://latent.space/p/goodfire-2",
         "published_at": "2026-12-26T23:44:20+00:00",
-        "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+        "fetched_at": "2026-12-29T20:54:05.682824+00:00",
         "category": "AI News",
         "tags": [
           "AI engineering",
@@ -153,7 +173,7 @@
         "source_url": "https://openai.com/index/animating-worlds",
         "canonical_url": "https://openai.com/index/animating-worlds",
         "published_at": "2026-12-23T00:00:00+00:00",
-        "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+        "fetched_at": "2026-12-29T20:54:05.682824+00:00",
         "category": "AI News",
         "tags": [
           "OpenAI"
@@ -172,7 +192,7 @@
         "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
         "canonical_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
         "published_at": "2026-12-23T00:00:00+00:00",
-        "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+        "fetched_at": "2026-12-29T20:54:05.682824+00:00",
         "category": "AI News",
         "tags": [
           "OpenAI",
@@ -192,7 +212,7 @@
         "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
         "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
         "published_at": "2026-12-22T19:00:00+00:00",
-        "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+        "fetched_at": "2026-12-29T20:54:05.682824+00:00",
         "category": "AI News",
         "tags": [
           "OpenAI"
@@ -312,7 +332,7 @@
         "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
         "canonical_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
         "published_at": "2026-12-21T18:12:39+00:00",
-        "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+        "fetched_at": "2026-12-29T20:54:05.682824+00:00",
         "category": "AI News",
         "tags": [
           "open models"
@@ -331,7 +351,7 @@
         "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
         "canonical_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
         "published_at": "2026-12-21T17:08:49+00:00",
-        "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+        "fetched_at": "2026-12-29T20:54:05.682824+00:00",
         "category": "AI News",
         "tags": [
           "open models",
@@ -370,7 +390,7 @@
         "source_url": "https://huggingface.co/blog/qwen4-harness-adapters",
         "canonical_url": "https://huggingface.co/blog/qwen4-harness-adapters",
         "published_at": "2026-12-18T00:00:00+00:00",
-        "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+        "fetched_at": "2026-12-29T20:54:05.682824+00:00",
         "category": "AI News",
         "tags": [
           "open models",
@@ -426,20 +446,42 @@
     ],
     "dev": [
       {
+        "id": "github-blog-333175fc5e881c61",
+        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "source": "GitHub Blog",
+        "source_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+        "canonical_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+        "published_at": "2026-12-29T16:00:00+00:00",
+        "fetched_at": "2026-12-29T20:54:05.682824+00:00",
+        "category": "Software & Dev",
+        "tags": [
+          "GitHub",
+          "Google",
+          "agents",
+          "security"
+        ],
+        "description": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+        "summary": "What happened: Niels Provos talked about security in an interview.\nIn simple words: A security expert shared how he thinks about keeping code safe and stopping hacks.\nSimple example: Writing secure code for a tool like bcrypt.\nWhy it matters: It helps you learn how to make your software safer.",
+        "simple_takeaway": "Why it matters: It helps you learn how to make your software safer.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
         "id": "github-blog-55d4c244c7b15107",
         "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
         "source": "GitHub Blog",
         "source_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
         "canonical_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
         "published_at": "2026-12-28T16:00:00+00:00",
-        "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+        "fetched_at": "2026-12-29T20:54:05.682824+00:00",
         "category": "Software & Dev",
         "tags": [
           "GitHub"
         ],
         "description": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
-        "summary": "What happened: GitHub rebuilt its system that turns web addresses into computer numbers.\nIn simple words: Finding the cause of internal name lookup failures was hard because the old system was too complex.\nSimple example: An internal name lookup fails, and you cannot easily tell if the resolver, server, or record sync caused it.\nWhy it matters: A simpler name lookup system makes fixing bugs much faster.",
-        "simple_takeaway": "Why it matters: A simpler name lookup system makes fixing bugs much faster.",
+        "summary": "What happened: When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro….\nIn simple words: GitHub Blog posted this update. Read the short note above; it contains the main point from the source.\nSimple example: keep this as background context and revisit it only when a related task appears in your work.",
+        "simple_takeaway": "Why it matters: it is useful to know the trend without reacting to every headline.",
         "importance": "Medium",
         "reading_time": "2 min read",
         "content_type": "article"
@@ -451,7 +493,7 @@
         "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
         "canonical_url": "https://blog.cloudflare.com/tepd-disaggregation",
         "published_at": "2026-12-23T20:11:04+00:00",
-        "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+        "fetched_at": "2026-12-29T20:54:05.682824+00:00",
         "category": "Software & Dev",
         "tags": [
           "infrastructure",
@@ -471,7 +513,7 @@
         "source_url": "https://blog.cloudflare.com/autonomous-waf/",
         "canonical_url": "https://blog.cloudflare.com/autonomous-waf",
         "published_at": "2026-12-22T20:50:57+00:00",
-        "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+        "fetched_at": "2026-12-29T20:54:05.682824+00:00",
         "category": "Software & Dev",
         "tags": [
           "infrastructure",
@@ -492,7 +534,7 @@
         "source_url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
         "canonical_url": "https://blog.cloudflare.com/dos-protection-stun-turn",
         "published_at": "2026-12-22T18:28:16+00:00",
-        "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+        "fetched_at": "2026-12-29T20:54:05.682824+00:00",
         "category": "Software & Dev",
         "tags": [
           "infrastructure",
@@ -533,7 +575,7 @@
         "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
         "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
         "published_at": "2026-12-22T16:00:00+00:00",
-        "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+        "fetched_at": "2026-12-29T20:54:05.682824+00:00",
         "category": "Software & Dev",
         "tags": [
           "GitHub",
@@ -553,7 +595,7 @@
         "source_url": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/",
         "canonical_url": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9",
         "published_at": "2026-12-21T18:05:00+00:00",
-        "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+        "fetched_at": "2026-12-29T20:54:05.682824+00:00",
         "category": "Software & Dev",
         "tags": [
           ".NET"
@@ -632,7 +674,7 @@
         "source_url": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/",
         "canonical_url": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11",
         "published_at": "2026-12-17T18:05:00+00:00",
-        "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+        "fetched_at": "2026-12-29T20:54:05.682824+00:00",
         "category": "Software & Dev",
         "tags": [
           ".NET"
@@ -651,7 +693,7 @@
         "source_url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
         "canonical_url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview",
         "published_at": "2026-12-15T18:05:00+00:00",
-        "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+        "fetched_at": "2026-12-29T20:54:05.682824+00:00",
         "category": "Software & Dev",
         "tags": [
           ".NET"

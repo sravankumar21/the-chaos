@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:27:44.070361+00:00",
+  "generated_at": "2026-12-29T20:54:05.682824+00:00",
   "items": [
     {
       "id": "yt-openai-09659d21e676e9e9",
@@ -8,7 +8,7 @@
       "source_url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
       "canonical_url": "https://youtube.com/watch?v=0R96QvzoPfI",
       "published_at": "2026-12-24T17:00:02+00:00",
-      "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+      "fetched_at": "2026-12-29T20:54:05.682824+00:00",
       "category": "AI Launches",
       "tags": [
         "launch",
@@ -29,7 +29,7 @@
       "source_url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
       "canonical_url": "https://youtube.com/watch?v=wEkJ3qe5adM",
       "published_at": "2026-12-23T20:25:21+00:00",
-      "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+      "fetched_at": "2026-12-29T20:54:05.682824+00:00",
       "category": "AI Launches",
       "tags": [
         "launch"
@@ -49,7 +49,7 @@
       "source_url": "https://www.youtube.com/shorts/HW7Z91FmVYU",
       "canonical_url": "https://youtube.com/shorts/HW7Z91FmVYU",
       "published_at": "2026-12-23T19:01:17+00:00",
-      "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+      "fetched_at": "2026-12-29T20:54:05.682824+00:00",
       "category": "AI Launches",
       "tags": [
         "launch"
@@ -64,12 +64,12 @@
     },
     {
       "id": "yt-dotnet-09926951b93bc85f",
-      "title": "Can You Run a .NET MAUI App in a Browser Without Rewriting It?",
+      "title": "Same C#, Same XAML: .NET MAUI in the Browser",
       "source": ".NET (YouTube)",
       "source_url": "https://www.youtube.com/watch?v=wkpGBgaOCo8",
       "canonical_url": "https://youtube.com/watch?v=wkpGBgaOCo8",
       "published_at": "2026-12-23T13:45:33+00:00",
-      "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+      "fetched_at": "2026-12-29T20:54:05.682824+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET"
@@ -171,7 +171,7 @@
       "source_url": "https://www.youtube.com/watch?v=BjDHXmC8mWY",
       "canonical_url": "https://youtube.com/watch?v=BjDHXmC8mWY",
       "published_at": "2026-12-22T15:00:06+00:00",
-      "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+      "fetched_at": "2026-12-29T20:54:05.682824+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET",
@@ -180,7 +180,7 @@
       "description": "",
       "summary": "What happened: the feed shared only a title, with no short description.\nIn simple words: there is not enough text here to explain it simply without opening the source.",
       "simple_takeaway": "Why it matters: open the source only if the title is directly relevant to you.",
-      "importance": "High",
+      "importance": "Medium",
       "reading_time": "2 min read",
       "content_type": "youtube",
       "host": ".NET (YouTube)"
@@ -192,7 +192,7 @@
       "source_url": "https://www.youtube.com/watch?v=UOWeBlRaCwI",
       "canonical_url": "https://youtube.com/watch?v=UOWeBlRaCwI",
       "published_at": "2026-12-21T15:00:16+00:00",
-      "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+      "fetched_at": "2026-12-29T20:54:05.682824+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET"
@@ -212,7 +212,7 @@
       "source_url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
       "canonical_url": "https://lexfridman.com/boris-cherny-katelyn-lesse",
       "published_at": "2026-12-20T22:41:25+00:00",
-      "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+      "fetched_at": "2026-12-29T20:54:05.682824+00:00",
       "category": "Podcasts",
       "tags": [
         "interviews",
@@ -274,7 +274,7 @@
       "source_url": "https://changelog.com/podcast/695",
       "canonical_url": "https://changelog.com/podcast/695",
       "published_at": "2026-12-15T21:00:00+00:00",
-      "fetched_at": "2026-12-28T23:27:44.070361+00:00",
+      "fetched_at": "2026-12-29T20:54:05.682824+00:00",
       "category": "Podcasts",
       "tags": [
         "open source",
