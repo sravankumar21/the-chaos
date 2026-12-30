@@ -1,24 +1,16 @@
 {
-  "generated_at": "2026-12-29T20:54:05.682824+00:00",
-  "last_successful_update": "2026-12-29T20:54:05.682824+00:00",
-  "last_attempted_update": "2026-12-29T20:54:05.682824+00:00",
+  "generated_at": "2026-12-30T20:21:06.546272+00:00",
+  "last_successful_update": "2026-12-30T20:21:06.546272+00:00",
+  "last_attempted_update": "2026-12-30T20:21:06.546272+00:00",
   "status": "live",
   "feed_stats": {
     "total_feeds": 12,
-    "successful_feeds": 11,
-    "failed_feeds": 1,
-    "total_entries": 28
+    "successful_feeds": 12,
+    "failed_feeds": 0,
+    "total_entries": 30
   },
-  "failed_feeds": [
-    {
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/rss.xml",
-      "error": "not well-formed (invalid token): line 1, column 0"
-    }
-  ],
-  "failed_feed_urls": [
-    "https://deepmind.google/blog/rss.xml"
-  ],
+  "failed_feeds": [],
+  "failed_feed_urls": [],
   "notes": {
     "summarization": "gemini",
     "gemini_budget": 5,
