@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30T20:21:06.546272+00:00",
-  "last_successful_update": "2026-12-30T20:21:06.546272+00:00",
-  "last_attempted_update": "2026-12-30T20:21:06.546272+00:00",
+  "generated_at": "2026-12-31T20:37:49.155902+00:00",
+  "last_successful_update": "2026-12-31T20:37:49.155902+00:00",
+  "last_attempted_update": "2026-12-31T20:37:49.155902+00:00",
   "status": "live",
   "feed_stats": {
     "total_feeds": 12,
     "successful_feeds": 12,
     "failed_feeds": 0,
-    "total_entries": 30
+    "total_entries": 26
   },
   "failed_feeds": [],
   "failed_feed_urls": [],

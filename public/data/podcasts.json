@@ -1,6 +1,27 @@
 {
-  "generated_at": "2026-12-30T20:21:06.546272+00:00",
+  "generated_at": "2026-12-31T20:37:49.155902+00:00",
   "items": [
+    {
+      "id": "yt-openai-3653887801070c17",
+      "title": "Preview iOS apps in Codex Cloud",
+      "source": "OpenAI (YouTube)",
+      "source_url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
+      "canonical_url": "https://youtube.com/watch?v=jL8TOX4IxLQ",
+      "published_at": "2026-12-30T22:48:47+00:00",
+      "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+      "category": "AI Launches",
+      "tags": [
+        "launch",
+        "cloud"
+      ],
+      "description": "",
+      "summary": "What happened: the feed shared only a title, with no short description.\nIn simple words: there is not enough text here to explain it simply without opening the source.",
+      "simple_takeaway": "Why it matters: open the source only if the title is directly relevant to you.",
+      "importance": "Medium",
+      "reading_time": "2 min read",
+      "content_type": "youtube",
+      "host": "OpenAI (YouTube)"
+    },
     {
       "id": "yt-openai-09659d21e676e9e9",
       "title": "Get the most out of GPT-6.3 Astra",
@@ -8,7 +29,7 @@
       "source_url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
       "canonical_url": "https://youtube.com/watch?v=0R96QvzoPfI",
       "published_at": "2026-12-24T17:00:02+00:00",
-      "fetched_at": "2026-12-30T20:21:06.546272+00:00",
+      "fetched_at": "2026-12-31T20:37:49.155902+00:00",
       "category": "AI Launches",
       "tags": [
         "launch",
@@ -29,7 +50,7 @@
       "source_url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
       "canonical_url": "https://youtube.com/watch?v=wEkJ3qe5adM",
       "published_at": "2026-12-23T20:25:21+00:00",
-      "fetched_at": "2026-12-30T20:21:06.546272+00:00",
+      "fetched_at": "2026-12-31T20:37:49.155902+00:00",
       "category": "AI Launches",
       "tags": [
         "launch"
@@ -37,7 +58,7 @@
       "description": "",
       "summary": "What happened: the feed shared only a title, with no short description.\nIn simple words: there is not enough text here to explain it simply without opening the source.",
       "simple_takeaway": "Why it matters: open the source only if the title is directly relevant to you.",
-      "importance": "Medium",
+      "importance": "Low",
       "reading_time": "2 min read",
       "content_type": "youtube",
       "host": "OpenAI (YouTube)"
@@ -69,7 +90,7 @@
       "source_url": "https://www.youtube.com/watch?v=wkpGBgaOCo8",
       "canonical_url": "https://youtube.com/watch?v=wkpGBgaOCo8",
       "published_at": "2026-12-23T13:45:33+00:00",
-      "fetched_at": "2026-12-30T20:21:06.546272+00:00",
+      "fetched_at": "2026-12-31T20:37:49.155902+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET"
@@ -171,7 +192,7 @@
       "source_url": "https://www.youtube.com/watch?v=BjDHXmC8mWY",
       "canonical_url": "https://youtube.com/watch?v=BjDHXmC8mWY",
       "published_at": "2026-12-22T15:00:06+00:00",
-      "fetched_at": "2026-12-30T20:21:06.546272+00:00",
+      "fetched_at": "2026-12-31T20:37:49.155902+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET",
@@ -274,7 +295,7 @@
       "source_url": "https://changelog.com/podcast/695",
       "canonical_url": "https://changelog.com/podcast/695",
       "published_at": "2026-12-15T21:00:00+00:00",
-      "fetched_at": "2026-12-30T20:21:06.546272+00:00",
+      "fetched_at": "2026-12-31T20:37:49.155902+00:00",
       "category": "Podcasts",
       "tags": [
         "open source",
