@@ -1,12 +1,52 @@
 {
-  "generated_at": "2026-12-31T20:37:49.155902+00:00",
+  "generated_at": "2027-01-01T20:57:07.858406+00:00",
   "highlights": [
-    "latent-space-0455825518dfb0ff",
-    "latent-space-792f3504a9320e68",
+    "latent-space-a6eaca451d0bb041",
+    "latent-space-91d3dfb27c71c596",
     "github-blog-b621d590a8578ad8"
   ],
   "categories": {
     "ai": [
+      {
+        "id": "latent-space-a6eaca451d0bb041",
+        "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+        "source": "Latent Space",
+        "source_url": "https://latent.space/p/ainews-grok-5/",
+        "canonical_url": "https://latent.space/p/ainews-grok-5",
+        "published_at": "2027-01-01T02:03:22+00:00",
+        "fetched_at": "2027-01-01T20:57:07.858406+00:00",
+        "category": "AI News",
+        "tags": [
+          "AI engineering",
+          "Anthropic"
+        ],
+        "description": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+        "summary": "What happened: Grok 5 took first place on FrontierRSI and third overall.\nIn simple words: A new AI model beat other systems in tests, ranking high in knowledge tasks and AI research.\nSimple example: Using an AI to help test code or research a tough programming problem.\nWhy it matters: You now have a better AI tool to help with your work.",
+        "simple_takeaway": "Why it matters: You now have a better AI tool to help with your work.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "latent-space-91d3dfb27c71c596",
+        "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+        "source": "Latent Space",
+        "source_url": "https://latent.space/p/2026-recap/",
+        "canonical_url": "https://latent.space/p/2026-recap",
+        "published_at": "2026-12-31T21:37:40+00:00",
+        "fetched_at": "2027-01-01T20:57:07.858406+00:00",
+        "category": "AI News",
+        "tags": [
+          "AI engineering",
+          "React"
+        ],
+        "description": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
+        "summary": "What happened: A developer tweeted about a tech talk and got shared by the speaker.\nIn simple words: Getting noticed online can feel like luck, but sharing good notes can help.\nSimple example: Writing notes about a React conference talk and having a well-known developer share them.\nWhy it matters: Sharing what you learn online can help people notice your work.",
+        "simple_takeaway": "Why it matters: Sharing what you learn online can help people notice your work.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
       {
         "id": "latent-space-0455825518dfb0ff",
         "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
@@ -14,14 +54,34 @@
         "source_url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
         "canonical_url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo",
         "published_at": "2026-12-31T06:33:49+00:00",
-        "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+        "fetched_at": "2027-01-01T20:57:07.858406+00:00",
         "category": "AI News",
         "tags": [
           "AI engineering"
         ],
         "description": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
-        "summary": "What happened: Alibaba released new Qwen Image and Audio models, but they are no longer open.\nIn simple words: Alibaba built strong AI models for pictures and speech, but you cannot freely use or see the code anymore.\nSimple example: A developer wants to use the new Qwen Image model for an app, but finds the code is closed.\nWhy it matters: You cannot freely access or use these new AI tools.",
-        "simple_takeaway": "Why it matters: You cannot freely access or use these new AI tools.",
+        "summary": "What happened: December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS.\nIn simple words: Latent Space posted this update. Read the short note above; it contains the main point from the source.\nSimple example: try one small, low-risk task with the tool and check where it helps or still needs human review.",
+        "simple_takeaway": "Why it matters: it helps you decide whether this is useful for your work, not just headline news.",
+        "importance": "High",
+        "reading_time": "2 min read",
+        "content_type": "article"
+      },
+      {
+        "id": "huggingface-blog-76cb7070bd7caa0c",
+        "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+        "source": "Hugging Face",
+        "source_url": "https://huggingface.co/blog/agentic-resource-discovery",
+        "canonical_url": "https://huggingface.co/blog/agentic-resource-discovery",
+        "published_at": "2026-12-31T00:00:00+00:00",
+        "fetched_at": "2027-01-01T20:57:07.858406+00:00",
+        "category": "AI News",
+        "tags": [
+          "open models",
+          "agents"
+        ],
+        "description": "",
+        "summary": "What happened: the feed shared only a title, with no short description.\nIn simple words: there is not enough text here to explain it simply without opening the source.",
+        "simple_takeaway": "Why it matters: open the source only if the title is directly relevant to you.",
         "importance": "High",
         "reading_time": "2 min read",
         "content_type": "article"
@@ -61,26 +121,6 @@
         "description": "December 29, 2026 — CFP closes tomorrow!",
         "summary": "What happened: December 29, 2026 — CFP closes tomorrow!\nIn simple words: Latent Space posted this update. Read the short note above; it contains the main point from the source.\nSimple example: keep this as background context and revisit it only when a related task appears in your work.",
         "simple_takeaway": "Why it matters: it is useful to know the trend without reacting to every headline.",
-        "importance": "High",
-        "reading_time": "2 min read",
-        "content_type": "article"
-      },
-      {
-        "id": "huggingface-blog-76cb7070bd7caa0c",
-        "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-        "source": "Hugging Face",
-        "source_url": "https://huggingface.co/blog/agentic-resource-discovery",
-        "canonical_url": "https://huggingface.co/blog/agentic-resource-discovery",
-        "published_at": "2026-12-30T00:00:00+00:00",
-        "fetched_at": "2026-12-31T20:37:49.155902+00:00",
-        "category": "AI News",
-        "tags": [
-          "open models",
-          "agents"
-        ],
-        "description": "",
-        "summary": "What happened: the feed shared only a title, with no short description.\nIn simple words: there is not enough text here to explain it simply without opening the source.",
-        "simple_takeaway": "Why it matters: open the source only if the title is directly relevant to you.",
         "importance": "High",
         "reading_time": "2 min read",
         "content_type": "article"
@@ -150,7 +190,7 @@
         "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
         "canonical_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
         "published_at": "2026-12-27T14:50:31+00:00",
-        "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+        "fetched_at": "2027-01-01T20:57:07.858406+00:00",
         "category": "AI News",
         "tags": [
           "DeepMind",
@@ -271,7 +311,7 @@
         "source_url": "https://openai.com/index/animating-worlds",
         "canonical_url": "https://openai.com/index/animating-worlds",
         "published_at": "2026-12-23T00:00:00+00:00",
-        "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+        "fetched_at": "2027-01-01T20:57:07.858406+00:00",
         "category": "AI News",
         "tags": [
           "OpenAI"
@@ -290,7 +330,7 @@
         "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
         "canonical_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
         "published_at": "2026-12-23T00:00:00+00:00",
-        "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+        "fetched_at": "2027-01-01T20:57:07.858406+00:00",
         "category": "AI News",
         "tags": [
           "OpenAI",
@@ -310,7 +350,7 @@
         "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
         "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
         "published_at": "2026-12-22T19:00:00+00:00",
-        "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+        "fetched_at": "2027-01-01T20:57:07.858406+00:00",
         "category": "AI News",
         "tags": [
           "OpenAI"
@@ -329,7 +369,7 @@
         "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
         "canonical_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
         "published_at": "2026-12-22T14:02:46+00:00",
-        "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+        "fetched_at": "2027-01-01T20:57:07.858406+00:00",
         "category": "AI News",
         "tags": [
           "DeepMind",
@@ -441,45 +481,6 @@
         "importance": "Low",
         "reading_time": "2 min read",
         "content_type": "article"
-      },
-      {
-        "id": "huggingface-blog-13eda3be1728c6c0",
-        "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-        "source": "Hugging Face",
-        "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-        "canonical_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-        "published_at": "2026-12-21T17:08:49+00:00",
-        "fetched_at": "2026-12-31T20:37:49.155902+00:00",
-        "category": "AI News",
-        "tags": [
-          "open models",
-          "agents"
-        ],
-        "description": "",
-        "summary": "What happened: the feed shared only a title, with no short description.\nIn simple words: there is not enough text here to explain it simply without opening the source.",
-        "simple_takeaway": "Why it matters: open the source only if the title is directly relevant to you.",
-        "importance": "Medium",
-        "reading_time": "2 min read",
-        "content_type": "article"
-      },
-      {
-        "id": "latent-space-aa767ca3c1afcbb6",
-        "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-        "source": "Latent Space",
-        "source_url": "https://latent.space/p/yc-ai/",
-        "canonical_url": "https://latent.space/p/yc-ai",
-        "published_at": "2026-12-21T16:00:00+00:00",
-        "fetched_at": "2026-12-22T19:58:17.424169+00:00",
-        "category": "AI News",
-        "tags": [
-          "AI engineering"
-        ],
-        "description": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
-        "summary": "What happened: Latent Space shared “How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed”.\nIn simple words: The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...\nSimple example: this is a reference point; check it only if it touches your stack or work.",
-        "simple_takeaway": "Why it matters: useful only if it affects your tools, decisions, or learning goals.",
-        "importance": "Medium",
-        "reading_time": "2 min read",
-        "content_type": "article"
       }
     ],
     "dev": [
@@ -490,15 +491,15 @@
         "source_url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
         "canonical_url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
         "published_at": "2026-12-30T16:00:00+00:00",
-        "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+        "fetched_at": "2027-01-01T20:57:07.858406+00:00",
         "category": "Software & Dev",
         "tags": [
           "GitHub",
           "agents"
         ],
         "description": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
-        "summary": "What happened: Readers looked back at the top GitHub blog posts from 2026.\nIn simple words: The stories focused on coding agents, automation, and how Git works under the hood.\nSimple example: Reading a popular blog post about using an agent to automate daily busywork.\nWhy it matters: It shows what topics developers cared about most for building with automation.",
-        "simple_takeaway": "Why it matters: It shows what topics developers cared about most for building with automation.",
+        "summary": "What happened: Readers looked back at popular GitHub blog posts from 2026.\nIn simple words: The posts focus on coding agents (AI that writes code) and automating busy work.\nSimple example: Reading about how to automate boring tasks in Git.\nWhy it matters: It highlights tools that save you time.",
+        "simple_takeaway": "Why it matters: It highlights tools that save you time.",
         "importance": "Medium",
         "reading_time": "2 min read",
         "content_type": "article"
@@ -510,7 +511,7 @@
         "source_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
         "canonical_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
         "published_at": "2026-12-29T16:00:00+00:00",
-        "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+        "fetched_at": "2027-01-01T20:57:07.858406+00:00",
         "category": "Software & Dev",
         "tags": [
           "GitHub",
@@ -532,7 +533,7 @@
         "source_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
         "canonical_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
         "published_at": "2026-12-28T16:00:00+00:00",
-        "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+        "fetched_at": "2027-01-01T20:57:07.858406+00:00",
         "category": "Software & Dev",
         "tags": [
           "GitHub"
@@ -551,7 +552,7 @@
         "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
         "canonical_url": "https://blog.cloudflare.com/tepd-disaggregation",
         "published_at": "2026-12-23T20:11:04+00:00",
-        "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+        "fetched_at": "2027-01-01T20:57:07.858406+00:00",
         "category": "Software & Dev",
         "tags": [
           "infrastructure",
@@ -571,7 +572,7 @@
         "source_url": "https://blog.cloudflare.com/autonomous-waf/",
         "canonical_url": "https://blog.cloudflare.com/autonomous-waf",
         "published_at": "2026-12-22T20:50:57+00:00",
-        "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+        "fetched_at": "2027-01-01T20:57:07.858406+00:00",
         "category": "Software & Dev",
         "tags": [
           "infrastructure",
@@ -732,32 +733,13 @@
         "source_url": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/",
         "canonical_url": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11",
         "published_at": "2026-12-17T18:05:00+00:00",
-        "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+        "fetched_at": "2027-01-01T20:57:07.858406+00:00",
         "category": "Software & Dev",
         "tags": [
           ".NET"
         ],
         "description": "The .NET AI building blocks grew beyond chat in the .NET 11 release cycle. See what's new for models, decisions, documents, vector data, speech, tools, and MCP. The post What’s new for AI in .NET 11 appeared first on .NET Blog .",
         "summary": "What happened: The .NET AI building blocks grew beyond chat in the .NET 11 release cycle. See what's new for models, decisions, documents, vector data, speech, tools, and MCP.\nIn simple words: Microsoft .NET Blog posted this update. Read the short note above; it contains the main point from the source.\nSimple example: compare the change with the version you use today and note anything that affects your setup.",
-        "simple_takeaway": "Why it matters: knowing what changed helps you plan upgrades calmly.",
-        "importance": "High",
-        "reading_time": "2 min read",
-        "content_type": "article"
-      },
-      {
-        "id": "dotnet-blog-c6a77e25955a33ef",
-        "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
-        "source": "Microsoft .NET Blog",
-        "source_url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
-        "canonical_url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview",
-        "published_at": "2026-12-15T18:05:00+00:00",
-        "fetched_at": "2026-12-31T20:37:49.155902+00:00",
-        "category": "Software & Dev",
-        "tags": [
-          ".NET"
-        ],
-        "description": "Meet IDecisionClient, an experimental .NET API for decision models. Ask a model a fixed set of questions and get a probability for each option you give it, from a hosted or local provider. The post Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET appeared first on .NET Blog .",
-        "summary": "What happened: Meet IDecisionClient, an experimental .NET API for decision models. Ask a model a fixed set of questions and get a probability for each option you give it, from a hosted or local provider.\nIn simple words: Microsoft .NET Blog posted this update. Read the short note above; it contains the main point from the source.\nSimple example: compare the change with the version you use today and note anything that affects your setup.",
         "simple_takeaway": "Why it matters: knowing what changed helps you plan upgrades calmly.",
         "importance": "High",
         "reading_time": "2 min read",

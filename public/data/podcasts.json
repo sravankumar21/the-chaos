@@ -1,6 +1,27 @@
 {
-  "generated_at": "2026-12-31T20:37:49.155902+00:00",
+  "generated_at": "2027-01-01T20:57:07.858406+00:00",
   "items": [
+    {
+      "id": "pod-lex-06e33c63258cd093",
+      "title": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy",
+      "source": "Lex Fridman Podcast",
+      "source_url": "https://lexfridman.com/bruce-schneier/?utm_source=rss&utm_medium=rss&utm_campaign=bruce-schneier",
+      "canonical_url": "https://lexfridman.com/bruce-schneier",
+      "published_at": "2026-12-31T23:31:18+00:00",
+      "fetched_at": "2027-01-01T20:57:07.858406+00:00",
+      "category": "Podcasts",
+      "tags": [
+        "interviews",
+        "agents",
+        "security"
+      ],
+      "description": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker’s Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to make them more secure. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep508-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://lexfridman.com/bruce-schneier-transcript CONTACT LEX: Feedback – give feedback to Lex: https://lexfridman.com/survey AMA – submit questions, videos or call-in: https://lexfridman.com/ama Hiring – join our team: https://lexfridman.com/hiring Other – other ways to get in touch: https://lexfridman.com/contact EPISODE LINKS: Bruce’s Website: https://www.schneier.com SPONSORS: To support this podcast, check out our sponsors & get discounts: GiveDirectly: Direct donations to people living in extreme poverty. Go to https://givedirectly.org/lex Crosby: AI law firm for commercial contracts. Go to https://crosby.ai/lex Fin: AI agent for customer service. Go to https://fin.ai/lex LMNT: Zero-sugar electrolyte drink mix. Go to https://drinklmnt.com/lex Blitzy: AI agent for large enterprise codebases. Go to https://blitzy.com/lex Perplexity: AI-powered answer engine. Go to https://perplexity.ai/ OUTLINE: (00:00) – Introduction (00:45) – Sponsors, Comments, and Reflections (08:46) – AI and cybersecurity (17:43) – NSA and credential stealing (24:06) – Can AI break cryptography? (52:24) – Encryption predictions for 2027 (1:01:43) – NSA power and secret hacking tools (1:11:26) – Edward Snowden (1:16:03) – Mass surveillance and privacy (1:29:00) – Recent widespread system outages (1:38:26) – AI existential risk (1:45:12) – Security theater (1:52:52) – Passwords (2:03:38) – Bitcoin and cryptocurrency (2:06:54) – Hacking social systems (2:16:07) – Hacking political systems (2:25:04) – Backdoors in hardware and software (2:40:21) – What makes humans special PODCAST LINKS: – Podcast Website: https://lexfridman.com/podcast – Apple Podcasts: https://apple.co/2lwqZIr – Spotify: https://open.spotify.com/episode/5yn4U22zffL8WAqm7lul8P – RSS: https://lexfridman.com/feed/podcast/ – Podcast Playlist: https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4 – Clips Channel: https://www.youtube.com/lexclips",
+      "summary": "What happened: Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker’s Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to make them more secure.\nIn simple words: Lex Fridman Podcast posted this update. Read the short note above; it contains the main point from the source.\nSimple example: if you run a web service, think about whether your own logs or traffic would show the same kind of pattern.",
+      "simple_takeaway": "Why it matters: small security changes can prevent expensive problems later.",
+      "importance": "High",
+      "reading_time": "3 min read",
+      "content_type": "podcast"
+    },
     {
       "id": "yt-openai-3653887801070c17",
       "title": "Preview iOS apps in Codex Cloud",
@@ -8,7 +29,7 @@
       "source_url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
       "canonical_url": "https://youtube.com/watch?v=jL8TOX4IxLQ",
       "published_at": "2026-12-30T22:48:47+00:00",
-      "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+      "fetched_at": "2027-01-01T20:57:07.858406+00:00",
       "category": "AI Launches",
       "tags": [
         "launch",
@@ -29,7 +50,7 @@
       "source_url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
       "canonical_url": "https://youtube.com/watch?v=0R96QvzoPfI",
       "published_at": "2026-12-24T17:00:02+00:00",
-      "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+      "fetched_at": "2027-01-01T20:57:07.858406+00:00",
       "category": "AI Launches",
       "tags": [
         "launch",
@@ -50,7 +71,7 @@
       "source_url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
       "canonical_url": "https://youtube.com/watch?v=wEkJ3qe5adM",
       "published_at": "2026-12-23T20:25:21+00:00",
-      "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+      "fetched_at": "2027-01-01T20:57:07.858406+00:00",
       "category": "AI Launches",
       "tags": [
         "launch"
@@ -90,7 +111,7 @@
       "source_url": "https://www.youtube.com/watch?v=wkpGBgaOCo8",
       "canonical_url": "https://youtube.com/watch?v=wkpGBgaOCo8",
       "published_at": "2026-12-23T13:45:33+00:00",
-      "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+      "fetched_at": "2027-01-01T20:57:07.858406+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET"
@@ -192,7 +213,7 @@
       "source_url": "https://www.youtube.com/watch?v=BjDHXmC8mWY",
       "canonical_url": "https://youtube.com/watch?v=BjDHXmC8mWY",
       "published_at": "2026-12-22T15:00:06+00:00",
-      "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+      "fetched_at": "2027-01-01T20:57:07.858406+00:00",
       "category": "Tech Talks",
       "tags": [
         ".NET",
@@ -295,7 +316,7 @@
       "source_url": "https://changelog.com/podcast/695",
       "canonical_url": "https://changelog.com/podcast/695",
       "published_at": "2026-12-15T21:00:00+00:00",
-      "fetched_at": "2026-12-31T20:37:49.155902+00:00",
+      "fetched_at": "2027-01-01T20:57:07.858406+00:00",
       "category": "Podcasts",
       "tags": [
         "open source",
